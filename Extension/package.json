@@ -1,0 +1,27 @@
+{
+  "name": "code-market-gameplay",
+  "displayName": "Code Market Gameplay",
+  "description": "Referência e habilidades do Code Market para scripts de gameplay.",
+  "version": "0.0.1",
+  "private": true,
+  "engines": { "vscode": "^1.90.0" },
+  "categories": ["Programming Languages"],
+  "main": "./src/extension.js",
+  "activationEvents": ["onLanguage:csharp"],
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "codeMarket",
+          "title": "Code Market",
+          "icon": "media/code.svg"
+        }
+      ]
+    },
+    "views": {
+      "codeMarket": [
+        { "id": "codeMarket.skills", "name": "Habilidades" }
+      ]
+    }
+  }
+}
