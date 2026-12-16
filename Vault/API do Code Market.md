@@ -31,4 +31,4 @@ Para consultar a origem no Windows, abra `Game/Game Files/Managed/JavaMarket.dll
 
 ## Próxima conferência
 
-O catálogo inicial em `Extension/src/catalogs/csharp.js` tem nove métodos. Priorizar a comparação da referência C# com as chamadas já presentes no script, como `GetShelf`, `IsEmpty`, `GetList`, `PutInBag`, `PutOnShelf`, `Remove` e `store.GetRemaining`. Conferir também nomes de parâmetros, constantes compostas e a disponibilidade de `Cell.Equals`.
+Priorizar a comparação da referência C# com as chamadas já presentes no script, como `GetShelf`, `IsEmpty`, `GetList`, `PutInBag`, `PutOnShelf`, `Remove` e `store.GetRemaining`. Conferir também nomes de parâmetros, constantes compostas e a disponibilidade de `Cell.Equals`.

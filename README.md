@@ -1,11 +1,11 @@
 # Code Market no VS Code
 
-Extensão para editar scripts do jogo Code Market. A primeira versão cobre uma parte da API C# e permite marcar habilidades por mundo.
+Projeto de aprendizado para criar do zero uma extensão do VS Code para os scripts do Code Market. O objetivo é oferecer documentação da API, sugestões e acompanhamento dos desbloqueios por mundo.
 
 - `Game/` guarda os scripts das gameplays.
-- `Extension/` contém a extensão.
+- `Extension/` é a pasta de trabalho da nova extensão.
 - `Vault/` contém a documentação. No Obsidian, selecione **Abrir pasta como cofre** e escolha `Vault`.
 
-Abra a raiz do projeto no VS Code 1.90 ou mais recente e pressione `F5` para abrir a extensão em uma janela de desenvolvimento. Nessa janela, abra `Game/C#/main.cs` e a aba **Code Market** na barra de atividades.
+Para começar, abra a pasta vazia `Extension/` no VS Code. Crie a pasta na raiz do repositório se ela ainda não existir. Siga o [primeiro exercício](Vault/Extensão%20do%20VS%20Code.md) para criar e executar um comando.
 
 [Documentação do projeto](Vault/Início.md) · [Continuidade](Vault/Continuidade.md)

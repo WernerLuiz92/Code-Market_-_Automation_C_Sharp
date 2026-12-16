@@ -11,7 +11,7 @@
 
 - Build instalada e origem da referência de cada linguagem. Registrar onde ficam os dados e quais campos representam assinatura, descrição, retorno e pré-requisito.
 - Conferir no jogo as adaptações C# marcadas como propostas na [[API do Code Market]].
-- Comparar a [[Árvore de habilidades e progressão]] transcrita da captura com a tela em C#. O protótipo oferece caixas independentes para `if` e `else`, mas só `if (x)` aparece na imagem.
+- Comparar a [[Árvore de habilidades e progressão]] transcrita da captura com a tela em C#. A captura mostra `if (x)` sem um nó separado para `else`. Em um mundo C# novo no modo Clássico, confira os pré-requisitos de `if`, `else` e `for` e verifique se `if` também libera `else`. [CODE-5](https://wgottschaltprojects.atlassian.net/browse/CODE-5)
 
 ## Inspeção local
 
@@ -22,6 +22,6 @@ Observado em `JavaMarket.dll`:
 - `JavaMarket.Scripting.ApiMethod` expõe `Owner`, `Name`, `Returns`, `Parameters`, `Signature`, `Description` e `Kind`.
 - `JavaMarket.App.ReferenceCatalog` contém métodos como `InCSharp`, `CSharpPage`, `Signature` e `CardNames`.
 - `JavaMarket.App.ReferenceEntry` contém `Feature` opcional, `Opens` e `TextFor`. Os dois últimos recebem o progresso da referência. Ainda falta confirmar a relação com as cartas.
-- O exemplo `Order order = robot.TakeOrder();` confirma a forma de chamada usada no script. A condição de retorno nulo em C# continua pendente.
+- O exemplo `Order order = robot.TakeOrder();` confirma a forma de chamada usada no script. O script também trata o retorno nulo.
 
-Os cadastros foram localizados em `RobotCommands`, `StoreCommands`, `OrderCommands`, `CustomerCommands`, `ShelfCommands`, `CellCommands` e `GameScripting.ProductMethods`. Veja [[API do Code Market]]. O registro de `takeOrder` indica retorno `Order` sem parâmetros e prevê `null` fora da posição da tela do caixa ou sem cliente aguardando. O script confirma a chamada C# `robot.TakeOrder()`.
+Os cadastros foram localizados em `RobotCommands`, `StoreCommands`, `OrderCommands`, `CustomerCommands`, `ShelfCommands`, `CellCommands` e `GameScripting.ProductMethods`. Veja [[API do Code Market]]. O registro de `takeOrder` indica retorno `Order` sem parâmetros e prevê `null` fora da posição da tela do caixa ou sem cliente aguardando. Confira a assinatura e essas condições na referência C# do jogo. [CODE-4](https://wgottschaltprojects.atlassian.net/browse/CODE-4)
