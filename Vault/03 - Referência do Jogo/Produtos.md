@@ -40,7 +40,7 @@ Os 29 identificadores vêm de `JavaMarket.World.Product`. O preço-base, o expos
 
 ## Métodos de Product
 
-O registro `GameScripting.ProductMethods` usa as formas abaixo. As assinaturas C# derivam de `CsGame.CreateHost`. Em C#, o produto é o receptor. Em C++, cada operação recebe um argumento explícito. Veja [[API Cpp]] e [[Cartas da API|Desbloqueios da API]].
+O registro `GameScripting.ProductMethods` usa as formas abaixo. As assinaturas C# derivam de `CsGame.CreateHost`. Em C#, o produto é o receptor. Em C++, cada operação recebe um argumento explícito. Veja [[API C++]] e [[Cartas da API|Desbloqueios da API]].
 
 | Cadastro | C# derivado | Resultado |
 |---|---|---|

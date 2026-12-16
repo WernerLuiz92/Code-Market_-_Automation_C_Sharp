@@ -30,7 +30,7 @@ cssclasses: [cm-home, wide]
 
 **81 operações**  ·  **648 assinaturas reconstruídas**  ·  **82 constantes**
 
-[[API CSharp detalhada|C#]]  ·  [[API Cpp|C++]]  ·  [[API Go|Go]]  ·  [[API Java|Java]]  ·  [[API JavaScript|JavaScript]]  ·  [[API PHP|PHP]]  ·  [[API Python|Python]]  ·  [[API Rust|Rust]]
+[[API CSharp detalhada|C#]]  ·  [[API C++|C++]]  ·  [[API Go|Go]]  ·  [[API Java|Java]]  ·  [[API JavaScript|JavaScript]]  ·  [[API PHP|PHP]]  ·  [[API Python|Python]]  ·  [[API Rust|Rust]]
 
 [[API do Code Market|Índice da API]]  ·  [[Guia das linguagens|Comparar sintaxes]]  ·  [[Validação por linguagem.base|Acompanhar validação ↗]]
 
@@ -45,7 +45,7 @@ cssclasses: [cm-home, wide]
 | [[Atendimento.canvas\|Atendimento]] | Como receber, embalar e finalizar um pedido? |
 | [[Reposição.canvas\|Reposição]] | Como pedir mercadoria e abastecer o expositor? |
 
-[[Catálogo de melhorias|Consultar as 139 melhorias]] · [[Árvore de progresso.canvas|Árvore da captura original]]
+[[Catálogo de melhorias|Consultar as 139 melhorias]] · [[Antigo - Árvore de progresso.canvas|Árvore da captura original]]
 
 > [!question] Para conferir em casa
 > Identifique a build do jogo e compare [[API CSharp detalhada#Robot|TakeOrder]] com a ajuda. Em um mundo Clássico, confira se `if` libera `else`. [[Árvore de habilidades|Ver evidências]] · [CODE-4](https://wgottschaltprojects.atlassian.net/browse/CODE-4) · [CODE-5](https://wgottschaltprojects.atlassian.net/browse/CODE-5)

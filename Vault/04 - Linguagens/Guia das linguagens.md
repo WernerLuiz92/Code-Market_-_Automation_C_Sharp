@@ -2,7 +2,7 @@
 
 [[API do Code Market]] · [[Fontes do jogo|Referência do jogo]]
 
-[[API Java|Java]] · [[API CSharp detalhada|C#]] · [[API Cpp|C++]] · [[API Python|Python]] · [[API JavaScript|JavaScript]] · [[API PHP|PHP]] · [[API Rust|Rust]] · [[API Go|Go]]
+[[API Java|Java]] · [[API CSharp detalhada|C#]] · [[API C++|C++]] · [[API Python|Python]] · [[API JavaScript|JavaScript]] · [[API PHP|PHP]] · [[API Rust|Rust]] · [[API Go|Go]]
 
 As oito opções aparecem em `JavaMarket.Scripting.CodeLanguage`. Cada código corresponde a uma DLL local no padrão `JavaMarket.<código>.dll`. A divisão entre jogo base e DLC segue as fontes da [[Fontes do jogo|Referência do jogo]].
 
@@ -25,7 +25,7 @@ Cada nota reúne 81 operações com parâmetros, retorno, exemplo de chamada e r
 |---|---|---|---|
 | [[API Java]] | `robot.takeOrder()` | `store.getStock(x, y)` | `product.getPrice()` |
 | [[API CSharp detalhada\|API CSharp]] | `robot.TakeOrder()` | `store.GetStock(x, y)` | `product.GetPrice()` |
-| [[API Cpp]] | `robot.take_order()` | `store.get_stock(x, y)` | `get_price(product)` |
+| [[API C++]] | `robot.take_order()` | `store.get_stock(x, y)` | `get_price(product)` |
 | [[API Python]] | `robot.take_order()` | `store.get_stock(x, y)` | `product.get_price()` |
 | [[API JavaScript]] | `robot.takeOrder()` | `store.getStock(x, y)` | `product.getPrice()` |
 | [[API PHP]] | `$robot->takeOrder()` | `$store->getStock($x, $y)` | `$product->getPrice()` |

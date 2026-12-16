@@ -4,7 +4,7 @@ Referência para o IntelliSense da [[Primeira extensão|Extensão do VS Code]]. 
 
 ## Assinaturas por linguagem
 
-[[API Java|Java]] · [[API CSharp detalhada|C#]] · [[API Cpp|C++]] · [[API Python|Python]] · [[API JavaScript|JavaScript]] · [[API PHP|PHP]] · [[API Rust|Rust]] · [[API Go|Go]]
+[[API Java|Java]] · [[API CSharp detalhada|C#]] · [[API C++|C++]] · [[API Python|Python]] · [[API JavaScript|JavaScript]] · [[API PHP|PHP]] · [[API Rust|Rust]] · [[API Go|Go]]
 
 Cada nota cobre 25 operações de Robot, 28 de Store, 7 de Order, 2 de Customer, 5 de Shelf, 3 de Cell e 11 de Product. São 81 operações comuns e 648 assinaturas reconstruídas. A cobertura se limita à API de gameplay desses sete tipos. Recursos da biblioteca padrão de cada linguagem seguem um catálogo próprio no jogo.
 

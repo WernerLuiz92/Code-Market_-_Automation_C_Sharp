@@ -3,5 +3,6 @@
   "showUnsupportedFiles": false,
   "readableLineLength": true,
   "attachmentFolderPath": "Anexos",
-  "showInlineTitle": true
+  "showInlineTitle": true,
+  "alwaysUpdateLinks": true
 }
