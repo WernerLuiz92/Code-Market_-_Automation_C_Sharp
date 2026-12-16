@@ -58,8 +58,10 @@ while — comprado
 
 Na inspeção local, o enum `JavaMarket.Java.LanguageFeature` contém `Variables`, `If`, `While`, `For`, `Methods`, `Arrays`, `Lists`, `Classes`, `Inheritance`, `Imports`, `Maps`, `Random`, `Comparisons`, `Arithmetic`, `Logic`, `Increments`, `Switch`, `Ternary`, `Print`, `Or`, `Not`, `Subtract`, `Multiply`, `Divide`, `Remainder` e `Exceptions`. Não há um valor `Else`. Isso reforça a hipótese de desbloqueio conjunto em Java. A equivalência em C# continua pendente.
 
-A descrição de `Shelf.getCount` associa a consulta remota `store.getStock(x, y)` a Busca. Veja [[Métodos da loja]]. O vínculo das demais cartas com os métodos ainda precisa ser conferido.
+A inspeção de 16/12/2026 em `JavaMarket.dll` encontrou `code.if` com pré-requisito `code.print`. A descrição menciona `if / else`. O registro `code.for` exige `code.increments`. Esses vínculos vêm do inicializador de `UpgradeCatalog`, nos argumentos `id` e `requires` de `Upgrade`. A descrição reforça a hipótese de que a mesma carta libera as duas ramificações. Falta observar o resultado em C#.
+
+Veja [[Desbloqueios da API]] para as cartas de métodos, incluindo `code.api.search` para `store.getStock(x, y)`.
 
 - **Observado** — `if (x)` aparece abaixo de `print()`. O caminho até `for (;;)` passa por `a < b` e `i++`. Não há um nó separado para `else` na captura.
 - **Inferido** — `ArrayList`, `HashMap` e `extends` sugerem Java. As linhas sugerem pré-requisitos de compra.
-- **A confirmar** — Conferir a árvore em C# e verificar se comprar `if (x)` também libera `else` antes de alterar as caixas da [[Extensão do VS Code]].
+- **A confirmar** — Conferir a árvore em C# e verificar se comprar `if (x)` também libera `else` em um mundo novo no modo Clássico. [CODE-5](https://wgottschaltprojects.atlassian.net/browse/CODE-5)

@@ -4,7 +4,7 @@
 
 ## Catálogo local
 
-Os 29 identificadores vêm de `JavaMarket.World.Product`. O preço-base, o expositor e a estação vêm de `ProductCatalog.Info`. Os nomes em português são traduções de apoio. Os identificadores de expositor são internos. Confira a grafia de `Entity` antes de usá-los como constantes no editor.
+Os 29 identificadores vêm de `JavaMarket.World.Product`. O preço-base, o expositor e a estação vêm de `ProductCatalog.Info`. Os nomes em português são traduções de apoio. Os identificadores de expositor são internos. Consulte [[Constantes da API]] para a grafia de cada linguagem. A coluna de identificadores usa os nomes internos de `Product`. Em C#, a conversão indica `Product.Icecream` e `Product.Eastercake`, ainda a conferir no jogo.
 
 | Produto | Identificador | Preço-base | Expositor interno | Disponibilidade |
 |---|---|---:|---|---|
@@ -40,9 +40,9 @@ Os 29 identificadores vêm de `JavaMarket.World.Product`. O preço-base, o expos
 
 ## Métodos de Product
 
-O registro `GameScripting.ProductMethods` usa as formas abaixo. A coluna C# é uma proposta de conversão. Todos recebem o produto como objeto da chamada e não têm argumentos explícitos.
+O registro `GameScripting.ProductMethods` usa as formas abaixo. As assinaturas C# derivam de `CsGame.CreateHost`. Em C#, o produto é o receptor. Em C++, cada operação recebe um argumento explícito. Veja [[API Cpp]] e [[Desbloqueios da API]].
 
-| Cadastro | C# proposto | Resultado |
+| Cadastro | C# derivado | Resultado |
 |---|---|---|
 | `isAlcohol` | `bool IsAlcohol()` | Cerveja, vinho, uísque e conhaque. Venda restrita das 22h até antes das 6h. |
 | `isAdultsOnly` | `bool IsAdultsOnly()` | Bebidas alcoólicas e cigarros. |
@@ -53,7 +53,7 @@ O registro `GameScripting.ProductMethods` usa as formas abaixo. A coluna C# é u
 | `getPrice` | `int GetPrice()` | Preço-base antes do multiplicador de receita. Para reposição, use o preço de compra da loja. |
 | `getName` | `string GetName()` | Nome no idioma do jogo. |
 | `getRack` | `Entity GetRack()` | Tipo de expositor desse produto. |
-| `getSeason` | `Season GetSeason()` | Estação exigida ou null para produtos disponíveis o ano todo. |
+| `getSeason` | `Season? GetSeason()` | Estação exigida ou null para produtos disponíveis o ano todo. |
 | `isInSeason` | `bool IsInSeason()` | Indica se a entrega pode trazer o produto agora. |
 
 As estações internas são `Summer`, `Autumn`, `Winter` e `Spring`. Cada uma dura dez dias. Fora da estação, a entrega não traz o item e cobra $10 por unidade solicitada.

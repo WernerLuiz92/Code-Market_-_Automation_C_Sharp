@@ -2,7 +2,13 @@
 
 ## Ponto de retomada
 
-Em 16/12/2026, removemos o protótipo e sua configuração de depuração. O próximo passo é criar o manifesto `Extension/package.json` e declarar o primeiro comando. Os scripts de gameplay ficam em `Game/`, incluindo `Game/C#/main.cs`.
+Em 16/12/2026, removemos o protótipo e a configuração de depuração. O exercício ainda está por começar. Os scripts de gameplay ficam em `Game/`, incluindo `Game/C#/main.cs`.
+
+**Ao abrir em casa**, leia [[Início]] e esta nota. Abra [[Extensão do VS Code]] na etapa 1 do [CODE-3](https://wgottschaltprojects.atlassian.net/browse/CODE-3). Crie `Extension/` na raiz se estiver ausente e abra essa pasta no VS Code. O Git não versiona pastas vazias.
+
+O primeiro arquivo será `Extension/package.json`. O roteiro propõe JavaScript com CommonJS e um comando chamado `codeMarket.hello`. A primeira entrega termina quando **Code Market: Olá** exibir **Code Market ativo!** na janela de desenvolvimento. O usuário escreve o código e pede orientação ou revisão por etapa. O roteiro completo também está no [épico da extensão](https://wgottschaltprojects.atlassian.net/browse/CODE-1).
+
+**Para retomar em outro chat**, peça ao Codex para ler `Vault/Início.md` e `Vault/Continuidade.md` e orientar a próxima etapa do CODE-3. Ao encerrar cada sessão, registre aqui a última etapa concluída, os arquivos envolvidos, o resultado observado, as dúvidas em aberto e a próxima ação com o link do cartão.
 
 ## CODE Sprint 1
 
@@ -14,9 +20,11 @@ O objetivo é executar uma extensão mínima criada do zero e registrar evidênc
 
 ## Pesquisa da API
 
-A inspeção estática de 15/12/2026 identificou 81 métodos em sete tipos, 29 produtos e oito linguagens. A build instalada ainda é desconhecida. Compare as conversões propostas em [[API do Code Market]] com a referência C# do jogo. O registro de `takeOrder` prevê `null` fora da posição da tela do caixa ou sem cliente aguardando. Veja [[Métodos do robô]].
+Em 16/12/2026, a inspeção estática mapeou 81 operações de sete tipos nas oito linguagens. [[Linguagens do jogo]] dá acesso às 648 assinaturas reconstruídas. [[Constantes da API]] reúne 82 valores, incluindo 29 produtos. [[Desbloqueios da API]] registra as cartas por método, os padrões por tipo e as exceções do modo Endless. [[Referência do jogo]] identifica os arquivos analisados. O marcador de novidades indica 1.6 e a build instalada continua pendente.
 
-A captura em [[Árvore de habilidades e progressão]] não mostra a linguagem nem a build. Verifique se desbloquear `if` também libera `else`, que não aparece como nó separado.
+Na próxima conferência, abra a ajuda C# e compare [[API CSharp]] com a página do robô. O registro de `takeOrder` prevê `null` fora da posição da tela do caixa ou sem cliente aguardando. Veja [[Métodos do robô]].
+
+A captura em [[Árvore de habilidades e progressão]] não mostra a linguagem nem a build. O texto de `code.if` menciona `if / else`. Confirme no modo Clássico se a compra libera ambos em C#.
 
 O Jira tem um cartão de pesquisa por linguagem. Cada cartão cobre a API e os desbloqueios, com a build e a fonte registradas no vault. [Épico de pesquisa](https://wgottschaltprojects.atlassian.net/browse/CODE-2)
 
