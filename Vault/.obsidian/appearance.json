@@ -1,0 +1,11 @@
+{
+  "showRibbon": true,
+  "theme": "obsidian",
+  "cssTheme": "Minimal",
+  "accentColor": "#65c6cc",
+  "textFontFamily": "Inter, Segoe UI",
+  "monospaceFontFamily": "JetBrains Mono, Consolas",
+  "enabledCssSnippets": [
+    "code-market"
+  ]
+}

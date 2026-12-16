@@ -2,7 +2,7 @@
 
 [[API do Code Market]] · [[Movimentos e mapa]] · [[Produtos]]
 
-Os registros vêm de `JavaMarket.Scripting` em `JavaMarket.dll`. A coluna C# adapta os tipos e a grafia. **Uso** indica uma chamada encontrada em `Game/C#/main.cs`. **Derivada** indica a grafia reconstruída a partir do adaptador. Veja [[API CSharp]] e [[Desbloqueios da API]]. Os retornos e comportamentos vêm do cadastro comum.
+Os registros vêm de `JavaMarket.Scripting` em `JavaMarket.dll`. A coluna C# adapta os tipos e a grafia. **Uso** indica uma chamada encontrada em `Game/C#/main.cs`. **Derivada** indica a grafia reconstruída a partir do adaptador. Veja [[API CSharp detalhada|API CSharp]] e [[Cartas da API|Desbloqueios da API]]. Os retornos e comportamentos vêm do cadastro comum.
 
 ## Order
 
@@ -47,4 +47,4 @@ Fonte local em `CellCommands`. Use `cell` como exemplo de variável.
 |---|---|---|---|
 | `getX` | `int GetX()` | Derivada | Coordenada horizontal da célula. |
 | `getY` | `int GetY()` | Derivada | Coordenada vertical da célula. |
-| `equals` | `bool Equals(object other)` | Derivada | Compara coordenadas. A página C# orienta usar `Equals` para comparar células obtidas separadamente. Veja [[Linguagens do jogo]]. |
+| `equals` | `bool Equals(object other)` | Derivada | Compara coordenadas. A página C# orienta usar `Equals` para comparar células obtidas separadamente. Veja [[Guia das linguagens\|Linguagens do jogo]]. |

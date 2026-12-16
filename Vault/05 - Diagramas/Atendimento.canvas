@@ -1,0 +1,18 @@
+{
+	"nodes":[
+		{"id":"cb2954f5d3f617e4","type":"text","x":0,"y":0,"width":300,"height":146,"text":"**Posicionar o robô**\n\n[[Movimentos e mapa]] · Fique atrás da tela e olhe para o caixa.","color":"5"},
+		{"id":"fbf75909768c3df4","type":"text","x":470,"y":0,"width":300,"height":146,"text":"**Aceitar o pedido**\n\n`robot.TakeOrder()` pode retornar `null`. Confira posição e fila.","color":"6"},
+		{"id":"2ae941939d23afc6","type":"text","x":940,"y":0,"width":300,"height":146,"text":"**Conferir o cliente**\n\nConsulte a idade e remova itens restritos quando necessário. [[Produtos]]","color":"2"},
+		{"id":"7b5cac3b577a1b26","type":"text","x":940,"y":290,"width":300,"height":146,"text":"**Coletar a mercadoria**\n\nVerifique a capacidade e o resultado de `Pick`. [[Métodos do robô]]","color":"5"},
+		{"id":"f76c53d87070d449","type":"text","x":470,"y":290,"width":300,"height":146,"text":"**Embalar**\n\nDiante da sacola, use `PutInBag`. Confira o retorno antes de avançar.","color":"4"},
+		{"id":"9371948476de25fb","type":"text","x":0,"y":290,"width":300,"height":146,"text":"**Concluir**\n\nCom `order.IsDone()`, o cliente paga pelo conteúdo da sacola e sai. [[Pedidos, clientes, expositores e células#Order|Order]]","color":"4"}
+	],
+	"edges":[
+		{"id":"7709bd161339f6a5","fromNode":"cb2954f5d3f617e4","fromSide":"right","toNode":"fbf75909768c3df4","toSide":"left","label":"Na tela"},
+		{"id":"532758a585041352","fromNode":"fbf75909768c3df4","fromSide":"right","toNode":"2ae941939d23afc6","toSide":"left","label":"Com pedido"},
+		{"id":"29b8e382ca2b4f08","fromNode":"2ae941939d23afc6","fromSide":"bottom","toNode":"7b5cac3b577a1b26","toSide":"top","label":"Há itens"},
+		{"id":"906ed7a9eb9bbf2e","fromNode":"7b5cac3b577a1b26","fromSide":"left","toNode":"f76c53d87070d449","toSide":"right","label":"Com carga"},
+		{"id":"8ec8f6d8dff08b13","fromNode":"f76c53d87070d449","fromSide":"left","toNode":"9371948476de25fb","toSide":"right","label":"Tudo embalado"},
+		{"id":"1476cd3758e6a610","fromNode":"f76c53d87070d449","fromSide":"bottom","toNode":"7b5cac3b577a1b26","toSide":"bottom","label":"Faltam itens"}
+	]
+}

@@ -1,6 +1,16 @@
+---
+tipo: referencia-api
+linguagem: "JavaScript"
+metodos: 81
+origem: DLL
+validacao: Pendente
+build: Desconhecida
+jira: "https://wgottschaltprojects.atlassian.net/browse/CODE-9"
+cssclasses: [table-max, cm-api]
+---
 # API do Code Market em JavaScript
 
-[[Linguagens do jogo]] · [[Constantes da API]] · [[Desbloqueios da API]]
+[[Guia das linguagens|Linguagens do jogo]] · [[Constantes|Constantes da API]] · [[Cartas da API|Desbloqueios da API]]
 
 As assinaturas têm anotações no estilo TypeScript para consulta. Insira apenas a chamada no script JavaScript. A ajuda indica `a === b` para células. Use `list.length` e `list.push(Product.TOMATO)`. Um índice ausente devolve `undefined`, enquanto a API pode devolver `null`. Verifique o índice antes de usar `splice`.
 
@@ -8,7 +18,7 @@ As assinaturas têm anotações no estilo TypeScript para consulta. Insira apena
 
 As 81 assinaturas foram reconstruídas a partir dos registros e conversores locais em 16/12/2026. Build desconhecida. As chamadas ilustram a sintaxe e usam variáveis de exemplo. Só `robot` e `store` são globais da loja e do robô. As regras de jogo vêm do cadastro comum. Falta conferir a exibição na tela.
 
-A coluna de acesso mostra a carta padrão ou o filtro de produto. O traço indica que a consulta não encontrou condição específica. ¹ Indisponível em Endless. ² Em Endless usa `code.api.register`. ³ Admite uma carta antiga. Veja [[Desbloqueios da API]].
+A coluna de acesso mostra a carta padrão ou o filtro de produto. O traço indica que a consulta não encontrou condição específica. ¹ Indisponível em Endless. ² Em Endless usa `code.api.register`. ³ Admite uma carta antiga. Veja [[Cartas da API|Desbloqueios da API]].
 
 [[#Robot]] · [[#Store]] · [[#Order]] · [[#Customer]] · [[#Shelf]] · [[#Cell]] · [[#Product]]
 
@@ -144,4 +154,4 @@ A coluna de acesso mostra a carta padrão ou o filtro de produto. O traço indic
 
 ## Origem
 
-JavaScriptGame.Signature e JsLanguagePages.AddGame. Consulte [[Referência do jogo]] para identificar os arquivos e [[API do Code Market]] para os critérios de interpretação.
+JavaScriptGame.Signature e JsLanguagePages.AddGame. Consulte [[Fontes do jogo|Referência do jogo]] para identificar os arquivos e [[API do Code Market]] para os critérios de interpretação.

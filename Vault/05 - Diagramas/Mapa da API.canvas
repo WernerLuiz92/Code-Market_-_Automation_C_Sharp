@@ -1,0 +1,21 @@
+{
+	"nodes":[
+		{"id":"b5883349906af2d4","type":"text","x":0,"y":0,"width":300,"height":146,"text":"## Robot\n[[Métodos do robô]] · global `robot`","color":"5"},
+		{"id":"95f7d5c65457d552","type":"text","x":0,"y":720,"width":300,"height":146,"text":"## Store\n[[Métodos da loja]] · global `store`","color":"4"},
+		{"id":"c4bc292dc884df09","type":"text","x":520,"y":0,"width":300,"height":146,"text":"## Order\n[[Pedidos, clientes, expositores e células#Order|Itens e quantidades]]","color":"6"},
+		{"id":"55ff969673fbbd9e","type":"text","x":520,"y":240,"width":300,"height":146,"text":"## Shelf\n[[Pedidos, clientes, expositores e células#Shelf|Estoque e capacidade]]","color":"2"},
+		{"id":"096a84b225055f50","type":"text","x":520,"y":480,"width":300,"height":146,"text":"## Customer\n[[Pedidos, clientes, expositores e células#Customer|Idade e paciência]]","color":"3"},
+		{"id":"20f42d02f5947a98","type":"text","x":520,"y":720,"width":300,"height":146,"text":"## Cell\n[[Pedidos, clientes, expositores e células#Cell|Coordenadas e igualdade]]","color":"4"},
+		{"id":"23f46f1d020ba7d2","type":"text","x":1040,"y":120,"width":300,"height":146,"text":"## Product\n[[Produtos]] · [[Constantes]]","color":"1"},
+		{"id":"6f0c212be6ffa674","type":"text","x":1040,"y":480,"width":300,"height":146,"text":"**Como ler**\nA seta indica o tipo retornado. Confira a ausência de valor em [[API CSharp detalhada]].","color":"5"}
+	],
+	"edges":[
+		{"id":"2db4e759a0991a1e","fromNode":"b5883349906af2d4","fromSide":"right","toNode":"c4bc292dc884df09","toSide":"left","label":"TakeOrder()"},
+		{"id":"b8b14b63cc2de742","fromNode":"b5883349906af2d4","fromSide":"right","toNode":"55ff969673fbbd9e","toSide":"left","label":"GetShelf()"},
+		{"id":"3b3af7328720678a","fromNode":"b5883349906af2d4","fromSide":"bottom","toNode":"096a84b225055f50","toSide":"left","label":"GetCustomer()"},
+		{"id":"3aa490594ad6ca88","fromNode":"95f7d5c65457d552","fromSide":"right","toNode":"096a84b225055f50","toSide":"left","label":"GetWaitingCustomer()"},
+		{"id":"6ae5283bdc5805da","fromNode":"95f7d5c65457d552","fromSide":"right","toNode":"20f42d02f5947a98","toSide":"left","label":"Find()"},
+		{"id":"31a0f88db0b6bf40","fromNode":"c4bc292dc884df09","fromSide":"right","toNode":"23f46f1d020ba7d2","toSide":"left","label":"GetProducts() · lista"},
+		{"id":"007ce819d1d6d2d7","fromNode":"55ff969673fbbd9e","fromSide":"right","toNode":"23f46f1d020ba7d2","toSide":"left","label":"GetProduct()"}
+	]
+}

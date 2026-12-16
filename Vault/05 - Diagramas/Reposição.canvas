@@ -1,0 +1,18 @@
+{
+	"nodes":[
+		{"id":"9948688aa41ad5cc","type":"text","x":0,"y":0,"width":300,"height":146,"text":"**Medir o estoque**\n\nUse `GetStock(x, y)` com Busca ou confira o expositor de perto. [[Cartas da API]]","color":"5"},
+		{"id":"33aa07a68c05064e","type":"text","x":470,"y":0,"width":300,"height":146,"text":"**Montar a lista**\n\nCada entrada vale uma unidade. Confira estação, saldo e capacidade. [[Produtos]]","color":"2"},
+		{"id":"4f9805fd0c364c1f","type":"text","x":940,"y":0,"width":300,"height":146,"text":"**Solicitar entrega**\n\n`store.CallDelivery(goods)` debita na hora. Se falhar, reveja a lista e o caminhão.","color":"6"},
+		{"id":"6889acae036d60a0","type":"text","x":940,"y":290,"width":300,"height":146,"text":"**Aguardar a garagem**\n\nVerifique `IsTruckHere()` e a abertura da porta. [[Métodos da loja]]","color":"5"},
+		{"id":"528847001d178611","type":"text","x":470,"y":290,"width":300,"height":146,"text":"**Descarregar**\n\nUse `Pick` no caminhão. Confira a carga e quantas unidades faltam.","color":"4"},
+		{"id":"d29d99aaa556951d","type":"text","x":0,"y":290,"width":300,"height":146,"text":"**Repor o expositor**\n\nConfira o produto e a posição antes de chamar `PutOnShelf`. [[Métodos do robô]]","color":"4"}
+	],
+	"edges":[
+		{"id":"d1a246a15b938eb2","fromNode":"9948688aa41ad5cc","fromSide":"right","toNode":"33aa07a68c05064e","toSide":"left","label":"Falta produto"},
+		{"id":"5005ce62dafa8eaa","fromNode":"33aa07a68c05064e","fromSide":"right","toNode":"4f9805fd0c364c1f","toSide":"left","label":"Lista pronta"},
+		{"id":"b72035218b4622bf","fromNode":"4f9805fd0c364c1f","fromSide":"bottom","toNode":"6889acae036d60a0","toSide":"top","label":"Aceita"},
+		{"id":"29a634fc98c0fc8d","fromNode":"6889acae036d60a0","fromSide":"left","toNode":"528847001d178611","toSide":"right","label":"Porta aberta"},
+		{"id":"5fd96d411a0b0cfd","fromNode":"528847001d178611","fromSide":"left","toNode":"d29d99aaa556951d","toSide":"right","label":"Com carga"},
+		{"id":"e35158bb51db6bb5","fromNode":"d29d99aaa556951d","fromSide":"bottom","toNode":"528847001d178611","toSide":"bottom","label":"Mais carga"}
+	]
+}

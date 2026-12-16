@@ -1,6 +1,16 @@
+---
+tipo: referencia-api
+linguagem: "C++"
+metodos: 81
+origem: DLL
+validacao: Pendente
+build: Desconhecida
+jira: "https://wgottschaltprojects.atlassian.net/browse/CODE-10"
+cssclasses: [table-max, cm-api]
+---
 # API do Code Market em C++
 
-[[Linguagens do jogo]] · [[Constantes da API]] · [[Desbloqueios da API]]
+[[Guia das linguagens|Linguagens do jogo]] · [[Constantes|Constantes da API]] · [[Cartas da API|Desbloqueios da API]]
 
 Use ponto nos globais e `->` nos ponteiros de objetos retornados, após verificar `nullptr`. A ajuda remove `?` do tipo e usa sentinelas para enums, como `Entity::None`. Confirme `Season::None` na tela. Consultas recebem `const`. As operações de produto são funções livres. Para editar a lista persistente use `auto& list = robot.get_list()`. A cópia por valor perde o vínculo.
 
@@ -8,7 +18,7 @@ Use ponto nos globais e `->` nos ponteiros de objetos retornados, após verifica
 
 As 81 assinaturas foram reconstruídas a partir dos registros e conversores locais em 16/12/2026. Build desconhecida. As chamadas ilustram a sintaxe e usam variáveis de exemplo. Só `robot` e `store` são globais da loja e do robô. As regras de jogo vêm do cadastro comum. Falta conferir a exibição na tela.
 
-A coluna de acesso mostra a carta padrão ou o filtro de produto. O traço indica que a consulta não encontrou condição específica. ¹ Indisponível em Endless. ² Em Endless usa `code.api.register`. ³ Admite uma carta antiga. Veja [[Desbloqueios da API]].
+A coluna de acesso mostra a carta padrão ou o filtro de produto. O traço indica que a consulta não encontrou condição específica. ¹ Indisponível em Endless. ² Em Endless usa `code.api.register`. ³ Admite uma carta antiga. Veja [[Cartas da API|Desbloqueios da API]].
 
 [[#Robot]] · [[#Store]] · [[#Order]] · [[#Customer]] · [[#Shelf]] · [[#Cell]] · [[#Product]]
 
@@ -144,4 +154,4 @@ A coluna de acesso mostra a carta padrão ou o filtro de produto. O traço indic
 
 ## Origem
 
-CppGame.TypeOf, ReferenceCatalog.CppDeclaration, CppType, CppProductTypeText e CppLanguagePages.RobotList. Consulte [[Referência do jogo]] para identificar os arquivos e [[API do Code Market]] para os critérios de interpretação.
+CppGame.TypeOf, ReferenceCatalog.CppDeclaration, CppType, CppProductTypeText e CppLanguagePages.RobotList. Consulte [[Fontes do jogo|Referência do jogo]] para identificar os arquivos e [[API do Code Market]] para os critérios de interpretação.

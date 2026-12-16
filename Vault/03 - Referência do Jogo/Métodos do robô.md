@@ -2,7 +2,7 @@
 
 [[API do Code Market]] · [[Movimentos e mapa]] · [[Produtos]]
 
-Os registros vêm de `JavaMarket.Scripting` em `JavaMarket.dll`. A coluna C# adapta os tipos e a grafia. **Uso** indica uma chamada encontrada em `Game/C#/main.cs`. **Derivada** indica a grafia reconstruída a partir do adaptador. Veja [[API CSharp]] e [[Desbloqueios da API]]. Os retornos e comportamentos vêm do cadastro comum.
+Os registros vêm de `JavaMarket.Scripting` em `JavaMarket.dll`. A coluna C# adapta os tipos e a grafia. **Uso** indica uma chamada encontrada em `Game/C#/main.cs`. **Derivada** indica a grafia reconstruída a partir do adaptador. Veja [[API CSharp detalhada|API CSharp]] e [[Cartas da API|Desbloqueios da API]]. Os retornos e comportamentos vêm do cadastro comum.
 
 ## Robot
 

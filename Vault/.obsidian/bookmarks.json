@@ -1,0 +1,47 @@
+{
+  "items": [
+    {
+      "type": "group",
+      "title": "Code Market",
+      "ctime": 1797429413627,
+      "items": [
+        {
+          "type": "file",
+          "path": "Início.md",
+          "ctime": 1797429413636,
+          "title": "Painel"
+        },
+        {
+          "type": "file",
+          "path": "Continuidade.md",
+          "ctime": 1797429413647,
+          "title": "Retomar"
+        },
+        {
+          "type": "file",
+          "path": "02 - Extensão VS Code/Primeira extensão.md",
+          "ctime": 1797429413665,
+          "title": "CODE-3 · Primeiro comando"
+        },
+        {
+          "type": "file",
+          "path": "04 - Linguagens/API CSharp detalhada.md",
+          "ctime": 1797429413701,
+          "title": "API C#"
+        },
+        {
+          "type": "file",
+          "path": "04 - Linguagens/Guia das linguagens.md",
+          "ctime": 1797429413732,
+          "title": "Linguagens"
+        },
+        {
+          "type": "file",
+          "path": "03 - Referência do Jogo/Cartas da API.md",
+          "ctime": 1797429413772,
+          "title": "Desbloqueios"
+        }
+      ]
+    }
+  ]
+}

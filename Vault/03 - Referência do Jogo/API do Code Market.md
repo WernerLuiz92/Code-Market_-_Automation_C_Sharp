@@ -1,10 +1,10 @@
 # API do Code Market
 
-Referência para o IntelliSense da [[Extensão do VS Code]]. Levantamento de 15 e 16/12/2026 a partir das DLLs locais e de `Game/C#/main.cs`. Build instalada desconhecida. A versão de assembly `0.0.0.0` não identifica a build.
+Referência para o IntelliSense da [[Primeira extensão|Extensão do VS Code]]. Levantamento de 15 e 16/12/2026 a partir das DLLs locais e de `Game/C#/main.cs`. Build instalada desconhecida. A versão de assembly `0.0.0.0` não identifica a build.
 
 ## Assinaturas por linguagem
 
-[[API Java|Java]] · [[API CSharp|C#]] · [[API Cpp|C++]] · [[API Python|Python]] · [[API JavaScript|JavaScript]] · [[API PHP|PHP]] · [[API Rust|Rust]] · [[API Go|Go]]
+[[API Java|Java]] · [[API CSharp detalhada|C#]] · [[API Cpp|C++]] · [[API Python|Python]] · [[API JavaScript|JavaScript]] · [[API PHP|PHP]] · [[API Rust|Rust]] · [[API Go|Go]]
 
 Cada nota cobre 25 operações de Robot, 28 de Store, 7 de Order, 2 de Customer, 5 de Shelf, 3 de Cell e 11 de Product. São 81 operações comuns e 648 assinaturas reconstruídas. A cobertura se limita à API de gameplay desses sete tipos. Recursos da biblioteca padrão de cada linguagem seguem um catálogo próprio no jogo.
 
@@ -12,16 +12,16 @@ Cada nota cobre 25 operações de Robot, 28 de Store, 7 de Order, 2 de Customer,
 
 | Nota | Cobertura |
 |---|---|
-| [[Linguagens do jogo]] | 8 linguagens, DLLs e conversores |
-| [[Constantes da API]] | 4 direções, 45 entidades, 29 produtos e 4 estações |
-| [[Desbloqueios da API]] | Cartas por método e tipo, filtros de produto e exceções do modo Endless |
+| [[Guia das linguagens\|Linguagens do jogo]] | 8 linguagens, DLLs e conversores |
+| [[Constantes\|Constantes da API]] | 4 direções, 45 entidades, 29 produtos e 4 estações |
+| [[Cartas da API\|Desbloqueios da API]] | Cartas por método e tipo, filtros de produto e exceções do modo Endless |
 | [[Métodos do robô]] | 25 métodos de Robot para movimentação, carga e atendimento |
 | [[Métodos da loja]] | 28 métodos de Store para mapa, caixa, tempo e entregas |
 | [[Pedidos, clientes, expositores e células]] | 7 de Order, 2 de Customer, 5 de Shelf e 3 de Cell |
 | [[Produtos]] | 11 métodos de Product e 29 produtos com preço-base, expositor e estação |
 | [[Movimentos e mapa]] | Direções, coordenadas e pontos de interação |
-| [[Árvore de habilidades e progressão]] | Cartas, custos e possíveis pré-requisitos |
-| [[Referência do jogo]] | Fontes e histórico da inspeção |
+| [[Árvore de habilidades\|Árvore de habilidades e progressão]] | Cartas, custos e possíveis pré-requisitos |
+| [[Fontes do jogo\|Referência do jogo]] | Fontes e histórico da inspeção |
 
 ## Como interpretar os 81 métodos
 
@@ -45,4 +45,4 @@ Onze descrições admitem ausência de resultado. Em Robot são `look`, `getShel
 
 ## Próxima conferência
 
-Na ajuda C#, confira primeiro `robot.TakeOrder()`, `Cell.Equals`, `Product.Icecream` e `Product.Eastercake`. Compare a assinatura, a descrição e o requisito com [[API CSharp]] e registre a build. [CODE-4](https://wgottschaltprojects.atlassian.net/browse/CODE-4)
+Na ajuda C#, confira primeiro `robot.TakeOrder()`, `Cell.Equals`, `Product.Icecream` e `Product.Eastercake`. Compare a assinatura, a descrição e o requisito com [[API CSharp detalhada|API CSharp]] e registre a build. [CODE-4](https://wgottschaltprojects.atlassian.net/browse/CODE-4)

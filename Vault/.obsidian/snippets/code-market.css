@@ -1,0 +1,42 @@
+/* Painel e referências do Code Market */
+.cm-home .inline-title, .cm-api .inline-title { display: none; }
+.cm-home .markdown-preview-sizer { max-width: 1020px; margin-inline: auto; }
+.cm-home h1 {
+  font-size: 2.55em;
+  letter-spacing: -.045em;
+  color: var(--text-normal);
+  margin-bottom: .15em;
+}
+.cm-home h2 { font-size: 1.18em; margin-top: 1.45em; }
+.cm-home .callout {
+  border: 1px solid rgba(var(--callout-color), .25);
+  border-radius: 14px;
+  padding: 1em 1.25em;
+}
+.cm-home .callout[data-callout="tip"] {
+  --callout-color: 88, 194, 186;
+  background: linear-gradient(105deg,rgba(69,175,165,.17),rgba(97,138,196,.08));
+}
+.cm-home .callout-content > p { margin: .6em 0 0; }
+.cm-home a.internal-link { font-weight: 550; text-decoration: none; }
+.cm-home a.internal-link:hover { text-decoration: underline; }
+.cm-home table, .cm-api table { width: 100%; }
+.cm-api .markdown-rendered td { vertical-align: top; padding: 9px 12px; }
+.cm-api .markdown-rendered th { color: var(--text-accent); }
+.cm-api .markdown-rendered td code { white-space: normal; overflow-wrap: anywhere; }
+.cm-api .markdown-rendered tbody tr:hover { background: var(--background-modifier-hover); }
+
+/* Atalhos de compatibilidade continuam acessíveis pelos links externos. */
+.cm-home .metadata-container,
+.cm-api.markdown-preview-view .metadata-container,
+.nav-file:has(> .nav-file-title[data-path="API CSharp.md"]),
+.nav-file:has(> .nav-file-title[data-path="Constantes da API.md"]),
+.nav-file:has(> .nav-file-title[data-path="Desbloqueios da API.md"]),
+.nav-file:has(> .nav-file-title[data-path="Extensão do VS Code.md"]),
+.nav-file:has(> .nav-file-title[data-path="Linguagens do jogo.md"]),
+.nav-file:has(> .nav-file-title[data-path="Referência do jogo.md"]),
+.nav-file:has(> .nav-file-title[data-path="Árvore de habilidades e progressão.md"]) { display: none; }
+.cm-home .markdown-preview-sizer > div > h1 { margin-top: .3em; }
+.cm-home .callout-title { font-size: 1.04em; }
+.cm-home .callout-content p:last-child { margin-bottom: 0; }
+.cm-home .markdown-preview-sizer > div > p { margin-block: .7em; }

@@ -4,7 +4,7 @@
 
 ## Catálogo local
 
-Os 29 identificadores vêm de `JavaMarket.World.Product`. O preço-base, o expositor e a estação vêm de `ProductCatalog.Info`. Os nomes em português são traduções de apoio. Os identificadores de expositor são internos. Consulte [[Constantes da API]] para a grafia de cada linguagem. A coluna de identificadores usa os nomes internos de `Product`. Em C#, a conversão indica `Product.Icecream` e `Product.Eastercake`, ainda a conferir no jogo.
+Os 29 identificadores vêm de `JavaMarket.World.Product`. O preço-base, o expositor e a estação vêm de `ProductCatalog.Info`. Os nomes em português são traduções de apoio. Os identificadores de expositor são internos. Consulte [[Constantes|Constantes da API]] para a grafia de cada linguagem. A coluna de identificadores usa os nomes internos de `Product`. Em C#, a conversão indica `Product.Icecream` e `Product.Eastercake`, ainda a conferir no jogo.
 
 | Produto | Identificador | Preço-base | Expositor interno | Disponibilidade |
 |---|---|---:|---|---|
@@ -40,7 +40,7 @@ Os 29 identificadores vêm de `JavaMarket.World.Product`. O preço-base, o expos
 
 ## Métodos de Product
 
-O registro `GameScripting.ProductMethods` usa as formas abaixo. As assinaturas C# derivam de `CsGame.CreateHost`. Em C#, o produto é o receptor. Em C++, cada operação recebe um argumento explícito. Veja [[API Cpp]] e [[Desbloqueios da API]].
+O registro `GameScripting.ProductMethods` usa as formas abaixo. As assinaturas C# derivam de `CsGame.CreateHost`. Em C#, o produto é o receptor. Em C++, cada operação recebe um argumento explícito. Veja [[API Cpp]] e [[Cartas da API|Desbloqueios da API]].
 
 | Cadastro | C# derivado | Resultado |
 |---|---|---|

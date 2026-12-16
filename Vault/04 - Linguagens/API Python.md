@@ -1,6 +1,16 @@
+---
+tipo: referencia-api
+linguagem: "Python"
+metodos: 81
+origem: DLL
+validacao: Pendente
+build: Desconhecida
+jira: "https://wgottschaltprojects.atlassian.net/browse/CODE-8"
+cssclasses: [table-max, cm-api]
+---
 # API do Code Market em Python
 
-[[Linguagens do jogo]] · [[Constantes da API]] · [[Desbloqueios da API]]
+[[Guia das linguagens|Linguagens do jogo]] · [[Constantes|Constantes da API]] · [[Cartas da API|Desbloqueios da API]]
 
 Os nomes usam snake_case. A ajuda mostra anotações de tipos. Trate `None` com `is None`. A ajuda aceita `a == b` para células. Use `len(items)` e `items.append(Product.TOMATO)`. Atribuir outra lista à variável local não atualiza a lista do robô.
 
@@ -8,7 +18,7 @@ Os nomes usam snake_case. A ajuda mostra anotações de tipos. Trate `None` com 
 
 As 81 assinaturas foram reconstruídas a partir dos registros e conversores locais em 16/12/2026. Build desconhecida. As chamadas ilustram a sintaxe e usam variáveis de exemplo. Só `robot` e `store` são globais da loja e do robô. As regras de jogo vêm do cadastro comum. Falta conferir a exibição na tela.
 
-A coluna de acesso mostra a carta padrão ou o filtro de produto. O traço indica que a consulta não encontrou condição específica. ¹ Indisponível em Endless. ² Em Endless usa `code.api.register`. ³ Admite uma carta antiga. Veja [[Desbloqueios da API]].
+A coluna de acesso mostra a carta padrão ou o filtro de produto. O traço indica que a consulta não encontrou condição específica. ¹ Indisponível em Endless. ² Em Endless usa `code.api.register`. ³ Admite uma carta antiga. Veja [[Cartas da API|Desbloqueios da API]].
 
 [[#Robot]] · [[#Store]] · [[#Order]] · [[#Customer]] · [[#Shelf]] · [[#Cell]] · [[#Product]]
 
@@ -144,4 +154,4 @@ A coluna de acesso mostra a carta padrão ou o filtro de produto. O traço indic
 
 ## Origem
 
-PythonGame.Signature, PyNames.Snake e PythonLanguagePages.AddGame. Consulte [[Referência do jogo]] para identificar os arquivos e [[API do Code Market]] para os critérios de interpretação.
+PythonGame.Signature, PyNames.Snake e PythonLanguagePages.AddGame. Consulte [[Fontes do jogo|Referência do jogo]] para identificar os arquivos e [[API do Code Market]] para os critérios de interpretação.

@@ -1,4 +1,7 @@
 {
   "newLinkFormat": "shortest",
-  "showUnsupportedFiles": false
+  "showUnsupportedFiles": false,
+  "readableLineLength": true,
+  "attachmentFolderPath": "Anexos",
+  "showInlineTitle": true
 }

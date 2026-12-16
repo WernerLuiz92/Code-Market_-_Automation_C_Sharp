@@ -1,0 +1,17 @@
+{
+	"nodes":[
+		{"id":"e55ca4084d517029","type":"text","x":0,"y":0,"width":300,"height":146,"text":"**Exemplo em C#**\n\n`Order order = robot.TakeOrder();`\n[[API CSharp detalhada#Robot|Catálogo C#]]","color":"5"},
+		{"id":"a59180c9b34736a8","type":"text","x":470,"y":0,"width":300,"height":146,"text":"**Identificar o receptor**\n\n`robot` é o global do tipo Robot. Selecione o catálogo pela linguagem.","color":"5"},
+		{"id":"0d521ef00cbc0bbb","type":"text","x":940,"y":0,"width":300,"height":146,"text":"**Resolver a chamada**\n\n`robot.takeOrder` é a chave comum. O adaptador C# usa `TakeOrder`. [[Guia das linguagens]]","color":"6"},
+		{"id":"d20010ab16d1efe1","type":"text","x":940,"y":290,"width":300,"height":146,"text":"**Tratar a ausência**\n\nO retorno é Order e pode ser `null` se não houver cliente ou se o robô estiver fora de posição.","color":"2"},
+		{"id":"9b712a93f9c00229","type":"text","x":470,"y":290,"width":300,"height":146,"text":"**Propagar o tipo**\n\nApós a verificação, relacione `order` ao tipo Order. [[Decisões técnicas]]","color":"6"},
+		{"id":"f3511f2d08183f26","type":"text","x":0,"y":290,"width":300,"height":146,"text":"**Sugerir membros**\n\nEm `order.`, sugira `GetRemaining` do pedido. A versão da loja trata da entrega.","color":"4"}
+	],
+	"edges":[
+		{"id":"42376b885835a2f8","fromNode":"e55ca4084d517029","fromSide":"right","toNode":"a59180c9b34736a8","toSide":"left","label":"Ler"},
+		{"id":"102c3ff59396c7c9","fromNode":"a59180c9b34736a8","fromSide":"right","toNode":"0d521ef00cbc0bbb","toSide":"left","label":"Consultar"},
+		{"id":"d369de5f032e06a2","fromNode":"0d521ef00cbc0bbb","fromSide":"bottom","toNode":"d20010ab16d1efe1","toSide":"top","label":"Retorno"},
+		{"id":"6065f0ebce0e10a9","fromNode":"d20010ab16d1efe1","fromSide":"left","toNode":"9b712a93f9c00229","toSide":"right","label":"Com valor"},
+		{"id":"14b594055aaa7f26","fromNode":"9b712a93f9c00229","fromSide":"left","toNode":"f3511f2d08183f26","toSide":"right","label":"Completar"}
+	]
+}

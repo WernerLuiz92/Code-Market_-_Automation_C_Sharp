@@ -1,0 +1,39 @@
+filters:
+  and:
+    - tipo == "referencia-api"
+properties:
+  file.name:
+    displayName: Referência
+  linguagem:
+    displayName: Linguagem
+  metodos:
+    displayName: Métodos
+  validacao:
+    displayName: Conferência
+  build:
+    displayName: Build
+  jira:
+    displayName: Jira
+views:
+  - type: table
+    name: Catálogos
+    order:
+      - file.name
+      - linguagem
+      - metodos
+      - validacao
+      - build
+      - jira
+    sort:
+      - property: linguagem
+        direction: ASC
+  - type: table
+    name: A conferir
+    filters:
+      and:
+        - validacao == "Pendente"
+    order:
+      - file.name
+      - validacao
+      - build
+      - jira

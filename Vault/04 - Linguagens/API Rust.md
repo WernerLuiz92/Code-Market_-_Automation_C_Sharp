@@ -1,6 +1,16 @@
+---
+tipo: referencia-api
+linguagem: "Rust"
+metodos: 81
+origem: DLL
+validacao: Pendente
+build: Desconhecida
+jira: "https://wgottschaltprojects.atlassian.net/browse/CODE-12"
+cssclasses: [table-max, cm-api]
+---
 # API do Code Market em Rust
 
-[[Linguagens do jogo]] · [[Constantes da API]] · [[Desbloqueios da API]]
+[[Guia das linguagens|Linguagens do jogo]] · [[Constantes|Constantes da API]] · [[Cartas da API|Desbloqueios da API]]
 
 `move` é convertido em `step` por `RustApiNames.Method`. A ajuda usa `Option<T>` para ausência. Extraia o valor com `if let Some(order)` antes de acessar o pedido. `Cell` admite `==`. A lista persistente usa `ProductList` com `push` e `len`. `store.call_delivery(&list)` recebe uma fatia. A página de `Shelf` indica que consultar estoque fora de posição interrompe o programa.
 
@@ -8,7 +18,7 @@
 
 As 81 assinaturas foram reconstruídas a partir dos registros e conversores locais em 16/12/2026. Build desconhecida. As chamadas ilustram a sintaxe e usam variáveis de exemplo. Só `robot` e `store` são globais da loja e do robô. As regras de jogo vêm do cadastro comum. Falta conferir a exibição na tela.
 
-A coluna de acesso mostra a carta padrão ou o filtro de produto. O traço indica que a consulta não encontrou condição específica. ¹ Indisponível em Endless. ² Em Endless usa `code.api.register`. ³ Admite uma carta antiga. Veja [[Desbloqueios da API]].
+A coluna de acesso mostra a carta padrão ou o filtro de produto. O traço indica que a consulta não encontrou condição específica. ¹ Indisponível em Endless. ² Em Endless usa `code.api.register`. ³ Admite uma carta antiga. Veja [[Cartas da API|Desbloqueios da API]].
 
 [[#Robot]] · [[#Store]] · [[#Order]] · [[#Customer]] · [[#Shelf]] · [[#Cell]] · [[#Product]]
 
@@ -144,4 +154,4 @@ A coluna de acesso mostra a carta padrão ou o filtro de produto. O traço indic
 
 ## Origem
 
-RustGame.Signature, RustApiNames.Method e RustLanguagePages.AddGame. Consulte [[Referência do jogo]] para identificar os arquivos e [[API do Code Market]] para os critérios de interpretação.
+RustGame.Signature, RustApiNames.Method e RustLanguagePages.AddGame. Consulte [[Fontes do jogo|Referência do jogo]] para identificar os arquivos e [[API do Code Market]] para os critérios de interpretação.

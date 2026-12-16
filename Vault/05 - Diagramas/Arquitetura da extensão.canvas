@@ -1,0 +1,17 @@
+{
+	"nodes":[
+		{"id":"75e5a3655c0f6c9a","type":"text","x":0,"y":0,"width":300,"height":146,"text":"**Manifesto**\n\n`package.json` declara o comando e aponta para o arquivo de entrada. [[Primeira extensão]]","color":"5"},
+		{"id":"7f266f157018ddb0","type":"text","x":470,"y":0,"width":300,"height":146,"text":"**Depuração**\n\n`.vscode/launch.json` aponta o host para a pasta da extensão.","color":"5"},
+		{"id":"59d2e9bd1da533e0","type":"text","x":940,"y":0,"width":300,"height":146,"text":"**Janela de desenvolvimento**\n\nPressione F5 e execute **Code Market: Olá** na Paleta de Comandos.","color":"6"},
+		{"id":"c8c21c7728f609a2","type":"text","x":940,"y":290,"width":300,"height":146,"text":"**Ativação**\n\nO VS Code carrega `extension.js` e chama `activate(context)` na ativação.","color":"6"},
+		{"id":"60930c9ecb89a44c","type":"text","x":470,"y":290,"width":300,"height":146,"text":"**Registro**\n\n`registerCommand` liga `codeMarket.hello` à função. Guarde o registro em `subscriptions`.","color":"2"},
+		{"id":"36635cdc9d2c4aae","type":"text","x":0,"y":290,"width":300,"height":146,"text":"**Resultado esperado**\n\nA função exibe **Code Market ativo!**. Registre o resultado em [[Continuidade]].","color":"4"}
+	],
+	"edges":[
+		{"id":"2d72247c24c2da83","fromNode":"75e5a3655c0f6c9a","fromSide":"right","toNode":"7f266f157018ddb0","toSide":"left","label":"Configurar"},
+		{"id":"8441ea9c5e78e845","fromNode":"7f266f157018ddb0","fromSide":"right","toNode":"59d2e9bd1da533e0","toSide":"left","label":"F5"},
+		{"id":"86cedff245be54d1","fromNode":"59d2e9bd1da533e0","fromSide":"bottom","toNode":"c8c21c7728f609a2","toSide":"top","label":"Primeiro uso"},
+		{"id":"667a542b252d5858","fromNode":"c8c21c7728f609a2","fromSide":"left","toNode":"60930c9ecb89a44c","toSide":"right","label":"Registrar"},
+		{"id":"a1b3f8110788681f","fromNode":"60930c9ecb89a44c","fromSide":"left","toNode":"36635cdc9d2c4aae","toSide":"right","label":"Executar"}
+	]
+}
