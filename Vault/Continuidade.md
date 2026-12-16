@@ -37,3 +37,9 @@ Depois de atualizar o repositório em outro computador, abra a pasta `Vault/` co
 Abra [[Início]] para acessar o painel, os seis mapas de [[Mapa da API.canvas|Canvas]] e a [[Validação por linguagem.base|base de pesquisa]]. Para navegar pelas seções de uma nota, abra o **Sumário** na barra direita. Os marcadores ficam à esquerda. Use a Paleta de Comandos para carregar os espaços **Desenvolvimento**, **Pesquisa** e **Gameplay**.
 
 O cofre usa Minimal com a paleta Nord, Minimal Theme Settings, Style Settings, Homepage, Quick Switcher++ e Advanced Tables. As notas de exercício ficam em [[Primeira extensão]], as evidências em [[Fontes do jogo]] e os modelos em [[Caderno de estudos]]. Os atalhos na raiz preservam os links antigos do Jira. A próxima atividade continua sendo a etapa 1 do CODE-3.
+
+O [[Catálogo de melhorias]] reúne os 139 registros de `UpgradeCatalog` e abre os três Canvas. Para retomar a validação, anote o modo e a build e compare duas compras com a ficha correspondente, incluindo o preço exibido e o requisito. Comece por `code.if` em Clássico e confirme se libera `else` em C#. [CODE-5](https://wgottschaltprojects.atlassian.net/browse/CODE-5)
+
+## Depois da extensão
+
+Após concluir o épico da extensão, avaliar a viabilidade de uma wiki de fãs do Code Market com anúncios. O cartão reúne os pontos a investigar antes de decidir se vale seguir com a ideia. [CODE-19](https://wgottschaltprojects.atlassian.net/browse/CODE-19)

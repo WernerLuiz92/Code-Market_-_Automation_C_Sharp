@@ -1,5 +1,7 @@
 # Árvore de habilidades e progressão
 
+[[Catálogo de melhorias|139 melhorias nas três abas]] · [[Melhorias - Código.canvas|Canvas da aba Código]]
+
 Fonte: captura de tela enviada pelo usuário em 15/12/2026. A imagem não mostra a versão do jogo nem a linguagem selecionada.
 
 ## Transcrição

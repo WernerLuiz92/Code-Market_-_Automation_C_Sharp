@@ -1,5 +1,7 @@
 # Referência do jogo
 
+Veja o [[Catálogo de melhorias]] para a inspeção de `UpgradeCatalog`, das funções de preço e da seleção dos ícones das três abas.
+
 ## Fontes disponíveis
 
 - O Code Market traz uma referência dentro do jogo, adaptada à linguagem. [Notas da atualização 1.1](https://steamdb.info/patchnotes/26815548/)

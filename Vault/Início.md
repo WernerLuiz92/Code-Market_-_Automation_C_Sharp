@@ -3,6 +3,8 @@ cssclasses: [cm-home, wide]
 ---
 # Code Market
 
+![[Code Market - Steam.jpg|Code Market, imagem oficial da Steam]]
+
 **Sprint 1**  ·  Extensão para VS Code  /  Pesquisa da API
 
 > [!tip] Próximo passo  ·  CODE-3
@@ -37,9 +39,13 @@ cssclasses: [cm-home, wide]
 | Explorar | Pergunta |
 |---|---|
 | [[Mapa da API.canvas\|Objetos da API]] | O que posso chamar depois de receber um pedido? |
-| [[Árvore de progresso.canvas\|Árvore de habilidades]] | Qual caminho leva até `for` ou Busca? |
+| [[Melhorias - Código.canvas\|Código]] | Qual caminho leva até `for` ou Busca? |
+| [[Melhorias - Serviços.canvas\|Serviços]] | Em que nível posso liberar cada expositor? |
+| [[Melhorias - Loja.canvas\|Loja]] | O que preciso para comprar robôs extras ou melhorar o caminhão? |
 | [[Atendimento.canvas\|Atendimento]] | Como receber, embalar e finalizar um pedido? |
 | [[Reposição.canvas\|Reposição]] | Como pedir mercadoria e abastecer o expositor? |
+
+[[Catálogo de melhorias|Consultar as 139 melhorias]] · [[Árvore de progresso.canvas|Árvore da captura original]]
 
 > [!question] Para conferir em casa
 > Identifique a build do jogo e compare [[API CSharp detalhada#Robot|TakeOrder]] com a ajuda. Em um mundo Clássico, confira se `if` libera `else`. [[Árvore de habilidades|Ver evidências]] · [CODE-4](https://wgottschaltprojects.atlassian.net/browse/CODE-4) · [CODE-5](https://wgottschaltprojects.atlassian.net/browse/CODE-5)

@@ -1,0 +1,1158 @@
+{
+  "nodes": [
+    {
+      "id": "d6224028e49eb816",
+      "type": "text",
+      "x": 0,
+      "y": -435,
+      "width": 570,
+      "height": 280,
+      "color": "4",
+      "text": "# Serviços\n\n**68 melhorias**\n\nAs setas apontam da carta anterior para a melhoria seguinte. As fichas trazem custos por compra e pendências de verificação.\n\n[[Melhorias - Serviços|Catálogo da aba]] · [[Catálogo de melhorias]]"
+    },
+    {
+      "id": "547ee63cbf86eb82",
+      "type": "text",
+      "x": 0,
+      "y": 1435,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Caixas decorativas\n\n**Preço-base** $100\n\n**Pré-requisito** Sem carta anterior\n\nDecoração de caixas.\n\n**Libera** a compra de caixas decorativas.\n\n[[Melhorias - Serviços#decor.boxes|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "335c2c2b1e7edd6e",
+      "type": "text",
+      "x": 690,
+      "y": 0,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Planta\n\n**Preço-base** $150\n\n**Pré-requisito** Caixas decorativas\n\nDecoração vegetal para a loja.\n\n**Libera** a compra de planta.\n\n[[Melhorias - Serviços#decor.plant|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "ee1ea0e1041fd93e",
+      "type": "text",
+      "x": 1380,
+      "y": 0,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Flor\n\n**Preço-base** $250\n\n**Pré-requisito** Planta\n\nVaso de flores para a decoração.\n\n**Libera** a compra de flor.\n\n[[Melhorias - Serviços#decor.flower|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "04cc17932457f7c9",
+      "type": "text",
+      "x": 2070,
+      "y": 0,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Placa\n\n**Preço-base** $500\n\n**Pré-requisito** Flor\n\nPlaca decorativa.\n\n**Libera** a compra de placa.\n\n[[Melhorias - Serviços#decor.sign|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "3c371ccfddd098c4",
+      "type": "text",
+      "x": 2760,
+      "y": 0,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Árvore de Natal\n\n**Preço-base** $1.000\n\n**Pré-requisito** Placa\n\nÁrvore festiva para decoração.\n\n**Libera** a compra de árvore de natal.\n\n[[Melhorias - Serviços#decor.christmastree|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "e34c5230052df05a",
+      "type": "text",
+      "x": 3450,
+      "y": 0,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Balões\n\n**Preço-base** $2.000\n\n**Pré-requisito** Árvore de Natal\n\nDecoração com balões.\n\n**Libera** a compra de balões.\n\n[[Melhorias - Serviços#decor.balloons|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "3a1c2ec91a31024d",
+      "type": "text",
+      "x": 690,
+      "y": 410,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Palmeira\n\n**Preço-base** $1.500\n\n**Pré-requisito** Caixas decorativas\n\nPalmeira decorativa.\n\n**Libera** a compra de palmeira.\n\n[[Melhorias - Serviços#decor.palm|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "9537ad9b1c9e3939",
+      "type": "text",
+      "x": 1380,
+      "y": 410,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Palmeira-leque\n\n**Preço-base** $2.000\n\n**Pré-requisito** Palmeira\n\nPalmeira-leque decorativa.\n\n**Libera** a compra de palmeira-leque.\n\n[[Melhorias - Serviços#decor.fanpalm|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "ef6e543e3544c1e5",
+      "type": "text",
+      "x": 2070,
+      "y": 410,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Costela-de-adão\n\n**Preço-base** $3.000\n\n**Pré-requisito** Palmeira-leque\n\nCostela-de-adão decorativa.\n\n**Libera** a compra de costela-de-adão.\n\n[[Melhorias - Serviços#decor.monstera|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "02f2c4a1155409df",
+      "type": "text",
+      "x": 2760,
+      "y": 410,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Dracena\n\n**Preço-base** $5.000\n\n**Pré-requisito** Costela-de-adão\n\nDracena decorativa.\n\n**Libera** a compra de dracena.\n\n[[Melhorias - Serviços#decor.dracaena|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "241d710dc2d06ca6",
+      "type": "text",
+      "x": 3450,
+      "y": 410,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Margaridas\n\n**Preço-base** $7.500\n\n**Pré-requisito** Dracena\n\nMargaridas decorativas.\n\n**Libera** a compra de margaridas.\n\n[[Melhorias - Serviços#decor.daisies|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "67e11c08e1531dba",
+      "type": "text",
+      "x": 690,
+      "y": 820,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Bebedouro\n\n**Preço-base** $3.000\n\n**Pré-requisito** Caixas decorativas · nível 3 do jogador\n\nBebedouro disponível como item da loja.\n\n**Libera** a compra de bebedouro.\n\n[[Melhorias - Serviços#decor.cooler|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "8837c6d717a7ce50",
+      "type": "text",
+      "x": 1380,
+      "y": 820,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Roda da sorte\n\n**Preço-base** $6.000\n\n**Pré-requisito** Bebedouro · nível 4 do jogador\n\nRoda da sorte com prêmios em dinheiro e experiência.\n\n**Libera** a compra de roda da sorte.\n\n[[Melhorias - Serviços#decor.wheel|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "d22daac4f2d356db",
+      "type": "text",
+      "x": 2070,
+      "y": 820,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Aquário\n\n**Preço-base** $10.000\n\n**Pré-requisito** Roda da sorte · nível 5 do jogador\n\nAquário disponível como decoração.\n\n**Libera** a compra de aquário.\n\n[[Melhorias - Serviços#decor.aquarium|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "bc6baa8c2212f42f",
+      "type": "text",
+      "x": 690,
+      "y": 1230,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Piso bege\n\n**Preço-base** $1.000\n\n**Pré-requisito** Caixas decorativas\n\nAdiciona uma opção de acabamento ou decoração ao tipo indicado.\n\n**Libera** a seleção do estilo piso bege.\n\n[[Melhorias - Serviços#decor.floor.beige|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "b5a946b210d6e47b",
+      "type": "text",
+      "x": 1380,
+      "y": 1230,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Piso grafite\n\n**Preço-base** $2.000\n\n**Pré-requisito** Piso bege\n\nAdiciona uma opção de acabamento ou decoração ao tipo indicado.\n\n**Libera** a seleção do estilo piso grafite.\n\n[[Melhorias - Serviços#decor.floor.graphite|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "ec9ff575cd418ce9",
+      "type": "text",
+      "x": 2070,
+      "y": 1230,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Piso madeira\n\n**Preço-base** $5.000\n\n**Pré-requisito** Piso grafite\n\nAdiciona uma opção de acabamento ou decoração ao tipo indicado.\n\n**Libera** a seleção do estilo piso madeira.\n\n[[Melhorias - Serviços#decor.floor.wood|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "957ed98eac080307",
+      "type": "text",
+      "x": 2760,
+      "y": 1230,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Piso diamante\n\n**Preço-base** $10.000\n\n**Pré-requisito** Piso madeira\n\nAdiciona uma opção de acabamento ou decoração ao tipo indicado.\n\n**Libera** a seleção do estilo piso diamante.\n\n[[Melhorias - Serviços#decor.floor.diamond|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "c6004ee7c0c7ce3b",
+      "type": "text",
+      "x": 3450,
+      "y": 1230,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Piso neon\n\n**Preço-base** $20.000\n\n**Pré-requisito** Piso diamante\n\nAdiciona uma opção de acabamento ou decoração ao tipo indicado.\n\n**Libera** a seleção do estilo piso neon.\n\n[[Melhorias - Serviços#decor.floor.neon|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "abd6231d11b974c5",
+      "type": "text",
+      "x": 690,
+      "y": 1640,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Parede tijolo\n\n**Preço-base** $1.000\n\n**Pré-requisito** Caixas decorativas\n\nAdiciona uma opção de acabamento ou decoração ao tipo indicado.\n\n**Libera** a seleção do estilo parede tijolo.\n\n[[Melhorias - Serviços#decor.walls.brick|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "1246c523b0ec2ad1",
+      "type": "text",
+      "x": 1380,
+      "y": 1640,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Parede pedra\n\n**Preço-base** $2.000\n\n**Pré-requisito** Parede tijolo\n\nAdiciona uma opção de acabamento ou decoração ao tipo indicado.\n\n**Libera** a seleção do estilo parede pedra.\n\n[[Melhorias - Serviços#decor.walls.stone|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "751eb5432ec29928",
+      "type": "text",
+      "x": 2070,
+      "y": 1640,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Parede reboco\n\n**Preço-base** $5.000\n\n**Pré-requisito** Parede pedra\n\nAdiciona uma opção de acabamento ou decoração ao tipo indicado.\n\n**Libera** a seleção do estilo parede reboco.\n\n[[Melhorias - Serviços#decor.walls.plaster|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "0c68a5840dcd87df",
+      "type": "text",
+      "x": 2760,
+      "y": 1640,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Parede azulejos\n\n**Preço-base** $10.000\n\n**Pré-requisito** Parede reboco\n\nAdiciona uma opção de acabamento ou decoração ao tipo indicado.\n\n**Libera** a seleção do estilo parede azulejos.\n\n[[Melhorias - Serviços#decor.walls.tiles|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "36ef18a914259f48",
+      "type": "text",
+      "x": 3450,
+      "y": 1640,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Parede neon\n\n**Preço-base** $20.000\n\n**Pré-requisito** Parede azulejos\n\nAdiciona uma opção de acabamento ou decoração ao tipo indicado.\n\n**Libera** a seleção do estilo parede neon.\n\n[[Melhorias - Serviços#decor.walls.neon|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "f8d958640c4a53e0",
+      "type": "text",
+      "x": 690,
+      "y": 2050,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Caminho madeira\n\n**Preço-base** $1.000\n\n**Pré-requisito** Caixas decorativas\n\nAdiciona uma opção de acabamento ou decoração ao tipo indicado.\n\n**Libera** a seleção do estilo caminho madeira.\n\n[[Melhorias - Serviços#decor.trail.wood|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "80d346e15b4b4644",
+      "type": "text",
+      "x": 1380,
+      "y": 2050,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Caminho pedra vermelha\n\n**Preço-base** $2.000\n\n**Pré-requisito** Caminho madeira\n\nAdiciona uma opção de acabamento ou decoração ao tipo indicado.\n\n**Libera** a seleção do estilo caminho pedra vermelha.\n\n[[Melhorias - Serviços#decor.trail.redstone|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "60443124a70183af",
+      "type": "text",
+      "x": 2070,
+      "y": 2050,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Caminho lajotas pretas\n\n**Preço-base** $5.000\n\n**Pré-requisito** Caminho pedra vermelha\n\nAdiciona uma opção de acabamento ou decoração ao tipo indicado.\n\n**Libera** a seleção do estilo caminho lajotas pretas.\n\n[[Melhorias - Serviços#decor.trail.blacktiles|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "c11b5e368c2b83e9",
+      "type": "text",
+      "x": 2760,
+      "y": 2050,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Caminho paralelepípedos\n\n**Preço-base** $10.000\n\n**Pré-requisito** Caminho lajotas pretas\n\nAdiciona uma opção de acabamento ou decoração ao tipo indicado.\n\n**Libera** a seleção do estilo caminho paralelepípedos.\n\n[[Melhorias - Serviços#decor.trail.cobblestone|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "e42b90b57e962384",
+      "type": "text",
+      "x": 3450,
+      "y": 2050,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Caminho neon\n\n**Preço-base** $20.000\n\n**Pré-requisito** Caminho paralelepípedos\n\nAdiciona uma opção de acabamento ou decoração ao tipo indicado.\n\n**Libera** a seleção do estilo caminho neon.\n\n[[Melhorias - Serviços#decor.trail.neon|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "a92af58fbf9fe331",
+      "type": "text",
+      "x": 690,
+      "y": 2460,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Poste lanterna\n\n**Preço-base** $1.000\n\n**Pré-requisito** Caixas decorativas\n\nAdiciona uma opção de acabamento ou decoração ao tipo indicado.\n\n**Libera** a seleção do estilo poste lanterna.\n\n[[Melhorias - Serviços#decor.lamp.lantern|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "306c3fdecafcb49f",
+      "type": "text",
+      "x": 1380,
+      "y": 2460,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Poste globo\n\n**Preço-base** $2.000\n\n**Pré-requisito** Poste lanterna\n\nAdiciona uma opção de acabamento ou decoração ao tipo indicado.\n\n**Libera** a seleção do estilo poste globo.\n\n[[Melhorias - Serviços#decor.lamp.globe|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "f026fb184ee0b5dd",
+      "type": "text",
+      "x": 2070,
+      "y": 2460,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Poste curvo\n\n**Preço-base** $5.000\n\n**Pré-requisito** Poste globo\n\nAdiciona uma opção de acabamento ou decoração ao tipo indicado.\n\n**Libera** a seleção do estilo poste curvo.\n\n[[Melhorias - Serviços#decor.lamp.crook|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "40b6877bca6807e7",
+      "type": "text",
+      "x": 2760,
+      "y": 2460,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Poste tocha\n\n**Preço-base** $10.000\n\n**Pré-requisito** Poste curvo\n\nAdiciona uma opção de acabamento ou decoração ao tipo indicado.\n\n**Libera** a seleção do estilo poste tocha.\n\n[[Melhorias - Serviços#decor.lamp.torch|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "687a0dcb1e5a4c7c",
+      "type": "text",
+      "x": 3450,
+      "y": 2460,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Poste neon\n\n**Preço-base** $20.000\n\n**Pré-requisito** Poste tocha\n\nAdiciona uma opção de acabamento ou decoração ao tipo indicado.\n\n**Libera** a seleção do estilo poste neon.\n\n[[Melhorias - Serviços#decor.lamp.neon|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "e35b2263183c4c3b",
+      "type": "text",
+      "x": 690,
+      "y": 2870,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Benches\n\n**Preço-base** $1.000\n\n**Pré-requisito** Caixas decorativas\n\nLibera a compra e a colocação de bancos para clientes.\n\n[[Melhorias - Serviços#decor.benches|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "9760394c23531856",
+      "type": "text",
+      "x": 1380,
+      "y": 2870,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Banco tronco\n\n**Preço-base** $2.000\n\n**Pré-requisito** Benches\n\nAdiciona uma opção de acabamento ou decoração ao tipo indicado.\n\n**Libera** a seleção do estilo banco tronco.\n\n[[Melhorias - Serviços#decor.bench.log|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "e3c9ecfd8a4b2560",
+      "type": "text",
+      "x": 2070,
+      "y": 2870,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Banco pedra\n\n**Preço-base** $5.000\n\n**Pré-requisito** Banco tronco\n\nAdiciona uma opção de acabamento ou decoração ao tipo indicado.\n\n**Libera** a seleção do estilo banco pedra.\n\n[[Melhorias - Serviços#decor.bench.stone|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "4adf993a4a0eb851",
+      "type": "text",
+      "x": 2760,
+      "y": 2870,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Banco jardim\n\n**Preço-base** $10.000\n\n**Pré-requisito** Banco pedra\n\nAdiciona uma opção de acabamento ou decoração ao tipo indicado.\n\n**Libera** a seleção do estilo banco jardim.\n\n[[Melhorias - Serviços#decor.bench.garden|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "149abf49faf4a5ae",
+      "type": "text",
+      "x": 3450,
+      "y": 2870,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Banco neon\n\n**Preço-base** $20.000\n\n**Pré-requisito** Banco jardim\n\nAdiciona uma opção de acabamento ou decoração ao tipo indicado.\n\n**Libera** a seleção do estilo banco neon.\n\n[[Melhorias - Serviços#decor.bench.neon|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "c89fd224f3fe4234",
+      "type": "text",
+      "x": 0,
+      "y": 5783,
+      "width": 570,
+      "height": 370,
+      "color": "3",
+      "text": "### Mesa de tomates\n\n**Preço-base** $0 · já liberada\n\n**Pré-requisito** Sem carta anterior · nível 1 do jogador\n\nColoca o item na lista de compras desde o início.\n\n**Libera** a compra de mesa de tomates para oferecer tomates.\n\n[[Melhorias - Serviços#racks.tomato|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "eef3c76d9e42cee4",
+      "type": "text",
+      "x": 690,
+      "y": 5296,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Estante de pão\n\n**Preço-base** $260\n\n**Pré-requisito** Mesa de tomates · nível 3 do jogador\n\nColoca o item na lista de compras após liberar a melhoria.\n\n**Libera** a compra de estante de pão para oferecer pães.\n\n[[Melhorias - Serviços#racks.bread|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "85b42f08cd74f727",
+      "type": "text",
+      "x": 690,
+      "y": 6270,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Mesa de abóboras\n\n**Preço-base** $100\n\n**Pré-requisito** Mesa de tomates · nível 2 do jogador\n\nColoca o item na lista de compras após liberar a melhoria.\n\n**Libera** a compra de mesa de abóboras para oferecer abóboras.\n\n[[Melhorias - Serviços#racks.pumpkin|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "71b80d626f4a85b9",
+      "type": "text",
+      "x": 1380,
+      "y": 4732,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Geladeira de bebidas\n\n**Preço-base** $400\n\n**Pré-requisito** Estante de pão · nível 3 do jogador\n\nColoca o item na lista de compras após liberar a melhoria.\n\n**Libera** a compra de geladeira de bebidas para oferecer refrigerantes.\n\n[[Melhorias - Serviços#racks.drinks|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "758f67c74946f0ad",
+      "type": "text",
+      "x": 2070,
+      "y": 4015,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Geladeira de cerveja\n\n**Preço-base** $650\n\n**Pré-requisito** Geladeira de bebidas · nível 4 do jogador\n\nColoca o item na lista de compras após liberar a melhoria.\n\n**Libera** a compra de geladeira de cerveja para oferecer cervejas.\n\n[[Melhorias - Serviços#racks.beer|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "84279ce61021deb2",
+      "type": "text",
+      "x": 2070,
+      "y": 5040,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Expositor de cigarros\n\n**Preço-base** $1.300\n\n**Pré-requisito** Geladeira de bebidas · nível 5 do jogador\n\nColoca o item na lista de compras após liberar a melhoria.\n\n**Libera** a compra de expositor de cigarros para oferecer cigarros.\n\n[[Melhorias - Serviços#racks.cigarettes|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "189db40dac6eff29",
+      "type": "text",
+      "x": 2070,
+      "y": 5450,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Expositor de vinho\n\n**Preço-base** $3.900\n\n**Pré-requisito** Geladeira de bebidas · nível 6 do jogador\n\nColoca o item na lista de compras após liberar a melhoria.\n\n**Libera** a compra de expositor de vinho para oferecer vinhos.\n\n[[Melhorias - Serviços#racks.wine|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "353f6fffb4c6326f",
+      "type": "text",
+      "x": 2760,
+      "y": 5450,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Armário de uísque\n\n**Preço-base** $9.100\n\n**Pré-requisito** Expositor de vinho · nível 7 do jogador\n\nColoca o item na lista de compras após liberar a melhoria.\n\n**Libera** a compra de armário de uísque para oferecer uísques.\n\n[[Melhorias - Serviços#racks.whisky|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "78f9dbed620761c8",
+      "type": "text",
+      "x": 3450,
+      "y": 5450,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Armário de conhaque\n\n**Preço-base** $15.600\n\n**Pré-requisito** Armário de uísque · nível 8 do jogador\n\nColoca o item na lista de compras após liberar a melhoria.\n\n**Libera** a compra de armário de conhaque para oferecer conhaques.\n\n[[Melhorias - Serviços#racks.cognac|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "dc8faa7cf265c4a1",
+      "type": "text",
+      "x": 1380,
+      "y": 5860,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Expositor de leite\n\n**Preço-base** $450\n\n**Pré-requisito** Estante de pão · nível 4 do jogador\n\nColoca o item na lista de compras após liberar a melhoria.\n\n**Libera** a compra de expositor de leite para oferecer leite.\n\n[[Melhorias - Serviços#racks.milk|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "b32e38a926565b53",
+      "type": "text",
+      "x": 1380,
+      "y": 6270,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Máquina de venda\n\n**Preço-base** $6.500\n\n**Pré-requisito** Mesa de abóboras · nível 5 do jogador\n\nColoca o item na lista de compras após liberar a melhoria.\n\n**Libera** a compra de máquina de venda para oferecer chocolate.\n\n[[Melhorias - Serviços#racks.vending|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "f00f7d28ed7e1057",
+      "type": "text",
+      "x": 2070,
+      "y": 6270,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Máquina de pipoca\n\n**Preço-base** $10.400\n\n**Pré-requisito** Máquina de venda · nível 6 do jogador\n\nColoca o item na lista de compras após liberar a melhoria.\n\n**Libera** a compra de máquina de pipoca para oferecer pipoca.\n\n[[Melhorias - Serviços#racks.popcorn|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "975aacaf132870dc",
+      "type": "text",
+      "x": 2760,
+      "y": 6270,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Geladeira de bifes\n\n**Preço-base** $10.400\n\n**Pré-requisito** Máquina de pipoca · nível 7 do jogador\n\nColoca o item na lista de compras após liberar a melhoria.\n\n**Libera** a compra de geladeira de bifes para oferecer bifes.\n\n[[Melhorias - Serviços#racks.steak|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "29498ada5a3685f3",
+      "type": "text",
+      "x": 3450,
+      "y": 6270,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Geladeira de caviar\n\n**Preço-base** $15.600\n\n**Pré-requisito** Geladeira de bifes · nível 8 do jogador\n\nColoca o item na lista de compras após liberar a melhoria.\n\n**Libera** a compra de geladeira de caviar para oferecer caviar.\n\n[[Melhorias - Serviços#racks.caviar|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "72f421b51502ecdd",
+      "type": "text",
+      "x": 2070,
+      "y": 5860,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Geladeira de trufas\n\n**Preço-base** $9.100\n\n**Pré-requisito** Expositor de leite · nível 6 do jogador\n\nColoca o item na lista de compras após liberar a melhoria.\n\n**Libera** a compra de geladeira de trufas para oferecer trufas.\n\n[[Melhorias - Serviços#racks.truffles|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "659dfc87597a9d5f",
+      "type": "text",
+      "x": 2760,
+      "y": 5860,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Geladeira de lagostas\n\n**Preço-base** $18.200\n\n**Pré-requisito** Geladeira de trufas · nível 7 do jogador\n\nColoca o item na lista de compras após liberar a melhoria.\n\n**Libera** a compra de geladeira de lagostas para oferecer lagostas.\n\n[[Melhorias - Serviços#racks.lobsters|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "9b48fb373aa07460",
+      "type": "text",
+      "x": 3450,
+      "y": 5860,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Máquina de café\n\n**Preço-base** $13.000\n\n**Pré-requisito** Geladeira de lagostas · nível 8 do jogador\n\nColoca o item na lista de compras após liberar a melhoria.\n\n**Libera** a compra de máquina de café para oferecer café.\n\n[[Melhorias - Serviços#racks.coffee|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "fb5819559007afa0",
+      "type": "text",
+      "x": 2760,
+      "y": 3400,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Mesa de melancias\n\n**Preço-base** $1.300\n\n**Pré-requisito** Geladeira de cerveja · nível 6 do jogador\n\nColoca o item na lista de compras após liberar a melhoria.\n\n**Libera** a compra de mesa de melancias para oferecer melancias.\n\n[[Melhorias - Serviços#racks.watermelon|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "4ff226de1800e48e",
+      "type": "text",
+      "x": 3450,
+      "y": 3400,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Expositor de morangos\n\n**Preço-base** $2.600\n\n**Pré-requisito** Mesa de melancias · nível 7 do jogador\n\nColoca o item na lista de compras após liberar a melhoria.\n\n**Libera** a compra de expositor de morangos para oferecer morangos.\n\n[[Melhorias - Serviços#seasons.strawberries|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "8e458cc310882d47",
+      "type": "text",
+      "x": 4140,
+      "y": 3400,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Balcão de sorvete\n\n**Preço-base** $6.500\n\n**Pré-requisito** Expositor de morangos · nível 8 do jogador\n\nColoca o item na lista de compras após liberar a melhoria.\n\n**Libera** a compra de balcão de sorvete para oferecer sorvete.\n\n[[Melhorias - Serviços#seasons.icecream|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "f582c7358a34a276",
+      "type": "text",
+      "x": 2760,
+      "y": 3810,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Mesa de geleias\n\n**Preço-base** $1.690\n\n**Pré-requisito** Geladeira de cerveja · nível 6 do jogador\n\nColoca o item na lista de compras após liberar a melhoria.\n\n**Libera** a compra de mesa de geleias para oferecer geleias.\n\n[[Melhorias - Serviços#seasons.jam|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "159bcb6b782e27cf",
+      "type": "text",
+      "x": 3450,
+      "y": 3810,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Expositor de máscaras\n\n**Preço-base** $2.500\n\n**Pré-requisito** Mesa de geleias · nível 7 do jogador\n\nColoca o item na lista de compras após liberar a melhoria.\n\n**Libera** a compra de expositor de máscaras para oferecer máscaras.\n\n[[Melhorias - Serviços#seasons.masks|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "cc93f89d1cb81e2e",
+      "type": "text",
+      "x": 4140,
+      "y": 3810,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Banca de mel\n\n**Preço-base** $6.000\n\n**Pré-requisito** Expositor de máscaras · nível 8 do jogador\n\nColoca o item na lista de compras após liberar a melhoria.\n\n**Libera** a compra de banca de mel para oferecer mel.\n\n[[Melhorias - Serviços#racks.honey|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "ffbc60deb766ec4c",
+      "type": "text",
+      "x": 2760,
+      "y": 4220,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Mesa de tangerinas\n\n**Preço-base** $1.560\n\n**Pré-requisito** Geladeira de cerveja · nível 6 do jogador\n\nColoca o item na lista de compras após liberar a melhoria.\n\n**Libera** a compra de mesa de tangerinas para oferecer tangerinas.\n\n[[Melhorias - Serviços#racks.tangerines|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "bfe616c09f630c3b",
+      "type": "text",
+      "x": 3450,
+      "y": 4220,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Expositor de fogos\n\n**Preço-base** $2.210\n\n**Pré-requisito** Mesa de tangerinas · nível 7 do jogador\n\nColoca o item na lista de compras após liberar a melhoria.\n\n**Libera** a compra de expositor de fogos para oferecer fogos de artifício.\n\n[[Melhorias - Serviços#seasons.fireworks|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "313d71a981d25cc7",
+      "type": "text",
+      "x": 4140,
+      "y": 4220,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Expositor de árvores\n\n**Preço-base** $3.900\n\n**Pré-requisito** Expositor de fogos · nível 8 do jogador\n\nColoca o item na lista de compras após liberar a melhoria.\n\n**Libera** a compra de expositor de árvores para oferecer árvores.\n\n[[Melhorias - Serviços#seasons.trees|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "b99b0a1d4456068f",
+      "type": "text",
+      "x": 2760,
+      "y": 4630,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Mesa de fertilizantes\n\n**Preço-base** $1.500\n\n**Pré-requisito** Geladeira de cerveja · nível 5 do jogador\n\nColoca o item na lista de compras após liberar a melhoria.\n\n**Libera** a compra de mesa de fertilizantes para oferecer fertilizante.\n\n[[Melhorias - Serviços#seasons.fertilizer|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "01069161ae1c980c",
+      "type": "text",
+      "x": 3450,
+      "y": 4630,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Mesa de bolos de Páscoa\n\n**Preço-base** $3.250\n\n**Pré-requisito** Mesa de fertilizantes · nível 6 do jogador\n\nColoca o item na lista de compras após liberar a melhoria.\n\n**Libera** a compra de mesa de bolos de páscoa para oferecer bolos de Páscoa.\n\n[[Melhorias - Serviços#seasons.easter|Ficha e compras]] · A conferir no jogo"
+    },
+    {
+      "id": "ed5ed34b0bf563ee",
+      "type": "text",
+      "x": 4140,
+      "y": 4630,
+      "width": 570,
+      "height": 370,
+      "color": "5",
+      "text": "### Balcão de tulipas\n\n**Preço-base** $5.000\n\n**Pré-requisito** Mesa de bolos de Páscoa · nível 7 do jogador\n\nColoca o item na lista de compras após liberar a melhoria.\n\n**Libera** a compra de balcão de tulipas para oferecer tulipas.\n\n[[Melhorias - Serviços#racks.tulips|Ficha e compras]] · A conferir no jogo"
+    }
+  ],
+  "edges": [
+    {
+      "id": "bb20de79ddf78fe7",
+      "fromNode": "547ee63cbf86eb82",
+      "fromSide": "right",
+      "toNode": "335c2c2b1e7edd6e",
+      "toSide": "left"
+    },
+    {
+      "id": "642a50c6986b67ce",
+      "fromNode": "335c2c2b1e7edd6e",
+      "fromSide": "right",
+      "toNode": "ee1ea0e1041fd93e",
+      "toSide": "left"
+    },
+    {
+      "id": "a724d0292204eae1",
+      "fromNode": "ee1ea0e1041fd93e",
+      "fromSide": "right",
+      "toNode": "04cc17932457f7c9",
+      "toSide": "left"
+    },
+    {
+      "id": "a3de31b350c99f9b",
+      "fromNode": "04cc17932457f7c9",
+      "fromSide": "right",
+      "toNode": "3c371ccfddd098c4",
+      "toSide": "left"
+    },
+    {
+      "id": "f0aa97e517c078be",
+      "fromNode": "3c371ccfddd098c4",
+      "fromSide": "right",
+      "toNode": "e34c5230052df05a",
+      "toSide": "left"
+    },
+    {
+      "id": "091af5b807e4d26b",
+      "fromNode": "547ee63cbf86eb82",
+      "fromSide": "right",
+      "toNode": "3a1c2ec91a31024d",
+      "toSide": "left"
+    },
+    {
+      "id": "363e8ac4dfdd0833",
+      "fromNode": "3a1c2ec91a31024d",
+      "fromSide": "right",
+      "toNode": "9537ad9b1c9e3939",
+      "toSide": "left"
+    },
+    {
+      "id": "aee33ede03b50be5",
+      "fromNode": "9537ad9b1c9e3939",
+      "fromSide": "right",
+      "toNode": "ef6e543e3544c1e5",
+      "toSide": "left"
+    },
+    {
+      "id": "1df69242ddcdc5b4",
+      "fromNode": "ef6e543e3544c1e5",
+      "fromSide": "right",
+      "toNode": "02f2c4a1155409df",
+      "toSide": "left"
+    },
+    {
+      "id": "6b4d9aec1689a475",
+      "fromNode": "02f2c4a1155409df",
+      "fromSide": "right",
+      "toNode": "241d710dc2d06ca6",
+      "toSide": "left"
+    },
+    {
+      "id": "6e5f7a70d643ae46",
+      "fromNode": "547ee63cbf86eb82",
+      "fromSide": "right",
+      "toNode": "67e11c08e1531dba",
+      "toSide": "left"
+    },
+    {
+      "id": "23ba64bddefeac6a",
+      "fromNode": "67e11c08e1531dba",
+      "fromSide": "right",
+      "toNode": "8837c6d717a7ce50",
+      "toSide": "left"
+    },
+    {
+      "id": "086c4d633ccce0d8",
+      "fromNode": "8837c6d717a7ce50",
+      "fromSide": "right",
+      "toNode": "d22daac4f2d356db",
+      "toSide": "left"
+    },
+    {
+      "id": "a6b3aa225ac0a6e8",
+      "fromNode": "547ee63cbf86eb82",
+      "fromSide": "right",
+      "toNode": "bc6baa8c2212f42f",
+      "toSide": "left"
+    },
+    {
+      "id": "d55870dab78c2aa0",
+      "fromNode": "bc6baa8c2212f42f",
+      "fromSide": "right",
+      "toNode": "b5a946b210d6e47b",
+      "toSide": "left"
+    },
+    {
+      "id": "fff7a85c53762632",
+      "fromNode": "b5a946b210d6e47b",
+      "fromSide": "right",
+      "toNode": "ec9ff575cd418ce9",
+      "toSide": "left"
+    },
+    {
+      "id": "bd27dbb6c423305d",
+      "fromNode": "ec9ff575cd418ce9",
+      "fromSide": "right",
+      "toNode": "957ed98eac080307",
+      "toSide": "left"
+    },
+    {
+      "id": "496bec7d1321253d",
+      "fromNode": "957ed98eac080307",
+      "fromSide": "right",
+      "toNode": "c6004ee7c0c7ce3b",
+      "toSide": "left"
+    },
+    {
+      "id": "aed9f0ff3c129984",
+      "fromNode": "547ee63cbf86eb82",
+      "fromSide": "right",
+      "toNode": "abd6231d11b974c5",
+      "toSide": "left"
+    },
+    {
+      "id": "518e861362581bc0",
+      "fromNode": "abd6231d11b974c5",
+      "fromSide": "right",
+      "toNode": "1246c523b0ec2ad1",
+      "toSide": "left"
+    },
+    {
+      "id": "8212d7c57e4b4a7f",
+      "fromNode": "1246c523b0ec2ad1",
+      "fromSide": "right",
+      "toNode": "751eb5432ec29928",
+      "toSide": "left"
+    },
+    {
+      "id": "7a7680adf64262e3",
+      "fromNode": "751eb5432ec29928",
+      "fromSide": "right",
+      "toNode": "0c68a5840dcd87df",
+      "toSide": "left"
+    },
+    {
+      "id": "905eade157ee8166",
+      "fromNode": "0c68a5840dcd87df",
+      "fromSide": "right",
+      "toNode": "36ef18a914259f48",
+      "toSide": "left"
+    },
+    {
+      "id": "2ba6c5642f742900",
+      "fromNode": "547ee63cbf86eb82",
+      "fromSide": "right",
+      "toNode": "f8d958640c4a53e0",
+      "toSide": "left"
+    },
+    {
+      "id": "d6c9bd18cefe1de7",
+      "fromNode": "f8d958640c4a53e0",
+      "fromSide": "right",
+      "toNode": "80d346e15b4b4644",
+      "toSide": "left"
+    },
+    {
+      "id": "b89bbdfa19a69b04",
+      "fromNode": "80d346e15b4b4644",
+      "fromSide": "right",
+      "toNode": "60443124a70183af",
+      "toSide": "left"
+    },
+    {
+      "id": "6cd2fe3137e2b551",
+      "fromNode": "60443124a70183af",
+      "fromSide": "right",
+      "toNode": "c11b5e368c2b83e9",
+      "toSide": "left"
+    },
+    {
+      "id": "a1cd9e0ecb15de5f",
+      "fromNode": "c11b5e368c2b83e9",
+      "fromSide": "right",
+      "toNode": "e42b90b57e962384",
+      "toSide": "left"
+    },
+    {
+      "id": "990dc82cca3bbfec",
+      "fromNode": "547ee63cbf86eb82",
+      "fromSide": "right",
+      "toNode": "a92af58fbf9fe331",
+      "toSide": "left"
+    },
+    {
+      "id": "8e082d29cb1af608",
+      "fromNode": "a92af58fbf9fe331",
+      "fromSide": "right",
+      "toNode": "306c3fdecafcb49f",
+      "toSide": "left"
+    },
+    {
+      "id": "1af3b7676d55cd0e",
+      "fromNode": "306c3fdecafcb49f",
+      "fromSide": "right",
+      "toNode": "f026fb184ee0b5dd",
+      "toSide": "left"
+    },
+    {
+      "id": "ca444029718f3b69",
+      "fromNode": "f026fb184ee0b5dd",
+      "fromSide": "right",
+      "toNode": "40b6877bca6807e7",
+      "toSide": "left"
+    },
+    {
+      "id": "24a32b507b20698e",
+      "fromNode": "40b6877bca6807e7",
+      "fromSide": "right",
+      "toNode": "687a0dcb1e5a4c7c",
+      "toSide": "left"
+    },
+    {
+      "id": "69a177a81c828cae",
+      "fromNode": "547ee63cbf86eb82",
+      "fromSide": "right",
+      "toNode": "e35b2263183c4c3b",
+      "toSide": "left"
+    },
+    {
+      "id": "7e9170a5c1f273a4",
+      "fromNode": "e35b2263183c4c3b",
+      "fromSide": "right",
+      "toNode": "9760394c23531856",
+      "toSide": "left"
+    },
+    {
+      "id": "01cec53d10f7e5b2",
+      "fromNode": "9760394c23531856",
+      "fromSide": "right",
+      "toNode": "e3c9ecfd8a4b2560",
+      "toSide": "left"
+    },
+    {
+      "id": "a43955963b85d0b9",
+      "fromNode": "e3c9ecfd8a4b2560",
+      "fromSide": "right",
+      "toNode": "4adf993a4a0eb851",
+      "toSide": "left"
+    },
+    {
+      "id": "c4a445b23255a2d6",
+      "fromNode": "4adf993a4a0eb851",
+      "fromSide": "right",
+      "toNode": "149abf49faf4a5ae",
+      "toSide": "left"
+    },
+    {
+      "id": "6a937cddcc05b451",
+      "fromNode": "c89fd224f3fe4234",
+      "fromSide": "right",
+      "toNode": "eef3c76d9e42cee4",
+      "toSide": "left"
+    },
+    {
+      "id": "3cee1b3c2c71c8c8",
+      "fromNode": "c89fd224f3fe4234",
+      "fromSide": "right",
+      "toNode": "85b42f08cd74f727",
+      "toSide": "left"
+    },
+    {
+      "id": "263eccffc4763ac5",
+      "fromNode": "eef3c76d9e42cee4",
+      "fromSide": "right",
+      "toNode": "71b80d626f4a85b9",
+      "toSide": "left"
+    },
+    {
+      "id": "362e62995f255a15",
+      "fromNode": "71b80d626f4a85b9",
+      "fromSide": "right",
+      "toNode": "758f67c74946f0ad",
+      "toSide": "left"
+    },
+    {
+      "id": "574eae2079146fdd",
+      "fromNode": "71b80d626f4a85b9",
+      "fromSide": "right",
+      "toNode": "84279ce61021deb2",
+      "toSide": "left"
+    },
+    {
+      "id": "e10b45254473f945",
+      "fromNode": "71b80d626f4a85b9",
+      "fromSide": "right",
+      "toNode": "189db40dac6eff29",
+      "toSide": "left"
+    },
+    {
+      "id": "af622dba451404e0",
+      "fromNode": "189db40dac6eff29",
+      "fromSide": "right",
+      "toNode": "353f6fffb4c6326f",
+      "toSide": "left"
+    },
+    {
+      "id": "477ace97a4e85f7f",
+      "fromNode": "353f6fffb4c6326f",
+      "fromSide": "right",
+      "toNode": "78f9dbed620761c8",
+      "toSide": "left"
+    },
+    {
+      "id": "833d90ce2bc89a7e",
+      "fromNode": "eef3c76d9e42cee4",
+      "fromSide": "right",
+      "toNode": "dc8faa7cf265c4a1",
+      "toSide": "left"
+    },
+    {
+      "id": "6cb6ea16e277cd0c",
+      "fromNode": "85b42f08cd74f727",
+      "fromSide": "right",
+      "toNode": "b32e38a926565b53",
+      "toSide": "left"
+    },
+    {
+      "id": "96966392ccbc73a7",
+      "fromNode": "b32e38a926565b53",
+      "fromSide": "right",
+      "toNode": "f00f7d28ed7e1057",
+      "toSide": "left"
+    },
+    {
+      "id": "f6c3728dc80f369f",
+      "fromNode": "f00f7d28ed7e1057",
+      "fromSide": "right",
+      "toNode": "975aacaf132870dc",
+      "toSide": "left"
+    },
+    {
+      "id": "183659ce81bf47fe",
+      "fromNode": "975aacaf132870dc",
+      "fromSide": "right",
+      "toNode": "29498ada5a3685f3",
+      "toSide": "left"
+    },
+    {
+      "id": "74f367b4ae54386d",
+      "fromNode": "dc8faa7cf265c4a1",
+      "fromSide": "right",
+      "toNode": "72f421b51502ecdd",
+      "toSide": "left"
+    },
+    {
+      "id": "cec9dc4af41fe607",
+      "fromNode": "72f421b51502ecdd",
+      "fromSide": "right",
+      "toNode": "659dfc87597a9d5f",
+      "toSide": "left"
+    },
+    {
+      "id": "7d79ef655c248592",
+      "fromNode": "659dfc87597a9d5f",
+      "fromSide": "right",
+      "toNode": "9b48fb373aa07460",
+      "toSide": "left"
+    },
+    {
+      "id": "5e0ac2de6f25f245",
+      "fromNode": "758f67c74946f0ad",
+      "fromSide": "right",
+      "toNode": "fb5819559007afa0",
+      "toSide": "left"
+    },
+    {
+      "id": "80009b0dc60a3b71",
+      "fromNode": "fb5819559007afa0",
+      "fromSide": "right",
+      "toNode": "4ff226de1800e48e",
+      "toSide": "left"
+    },
+    {
+      "id": "58844903e6874cca",
+      "fromNode": "4ff226de1800e48e",
+      "fromSide": "right",
+      "toNode": "8e458cc310882d47",
+      "toSide": "left"
+    },
+    {
+      "id": "9598c7c903628dcc",
+      "fromNode": "758f67c74946f0ad",
+      "fromSide": "right",
+      "toNode": "f582c7358a34a276",
+      "toSide": "left"
+    },
+    {
+      "id": "5d8454aa4d7dd9a6",
+      "fromNode": "f582c7358a34a276",
+      "fromSide": "right",
+      "toNode": "159bcb6b782e27cf",
+      "toSide": "left"
+    },
+    {
+      "id": "d7e05950a3ea99f8",
+      "fromNode": "159bcb6b782e27cf",
+      "fromSide": "right",
+      "toNode": "cc93f89d1cb81e2e",
+      "toSide": "left"
+    },
+    {
+      "id": "f322882da872c849",
+      "fromNode": "758f67c74946f0ad",
+      "fromSide": "right",
+      "toNode": "ffbc60deb766ec4c",
+      "toSide": "left"
+    },
+    {
+      "id": "91cdf6f3167ec953",
+      "fromNode": "ffbc60deb766ec4c",
+      "fromSide": "right",
+      "toNode": "bfe616c09f630c3b",
+      "toSide": "left"
+    },
+    {
+      "id": "7408ba6216b36f68",
+      "fromNode": "bfe616c09f630c3b",
+      "fromSide": "right",
+      "toNode": "313d71a981d25cc7",
+      "toSide": "left"
+    },
+    {
+      "id": "0d61ee15906f24f1",
+      "fromNode": "758f67c74946f0ad",
+      "fromSide": "right",
+      "toNode": "b99b0a1d4456068f",
+      "toSide": "left"
+    },
+    {
+      "id": "449958387514ead1",
+      "fromNode": "b99b0a1d4456068f",
+      "fromSide": "right",
+      "toNode": "01069161ae1c980c",
+      "toSide": "left"
+    },
+    {
+      "id": "728b8fee9d13f359",
+      "fromNode": "01069161ae1c980c",
+      "fromSide": "right",
+      "toNode": "ed5ed34b0bf563ee",
+      "toSide": "left"
+    }
+  ]
+}
