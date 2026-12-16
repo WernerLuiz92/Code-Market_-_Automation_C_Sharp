@@ -10,9 +10,18 @@
 ## Dados a confirmar
 
 - Build instalada e origem da referência de cada linguagem. Registrar onde ficam os dados e quais campos representam assinatura, descrição, retorno e pré-requisito.
-- `robot.TakeOrder()` é atribuído a `Order` no script C#, que também trata `null`. Confirmar a assinatura e as condições exatas em que retorna `null` na referência atual.
-- Confirmar os nomes e os pré-requisitos das cartas, inclusive se `if` e `else` correspondem a desbloqueios distintos. O protótipo oferece caixas independentes até a conferência.
+- Conferir no jogo as adaptações C# marcadas como propostas na [[API do Code Market]].
+- Comparar a [[Árvore de habilidades e progressão]] transcrita da captura com a tela em C#. O protótipo oferece caixas independentes para `if` e `else`, mas só `if (x)` aparece na imagem.
 
 ## Inspeção local
 
-Pendente para a instalação no computador de casa.
+Inspeção estática em 15/12/2026, sem executar o jogo. Em `Game/Game Files/Managed/`, há `JavaMarket.dll` e oito DLLs específicas de linguagem, incluindo `JavaMarket.CSharp.dll`. A versão de assembly da DLL principal é `0.0.0.0`. A build instalada segue desconhecida.
+
+Observado em `JavaMarket.dll`:
+
+- `JavaMarket.Scripting.ApiMethod` expõe `Owner`, `Name`, `Returns`, `Parameters`, `Signature`, `Description` e `Kind`.
+- `JavaMarket.App.ReferenceCatalog` contém métodos como `InCSharp`, `CSharpPage`, `Signature` e `CardNames`.
+- `JavaMarket.App.ReferenceEntry` contém `Feature` opcional, `Opens` e `TextFor`. Os dois últimos recebem o progresso da referência. Ainda falta confirmar a relação com as cartas.
+- O exemplo `Order order = robot.TakeOrder();` confirma a forma de chamada usada no script. A condição de retorno nulo em C# continua pendente.
+
+Os cadastros foram localizados em `RobotCommands`, `StoreCommands`, `OrderCommands`, `CustomerCommands`, `ShelfCommands`, `CellCommands` e `GameScripting.ProductMethods`. Veja [[API do Code Market]]. O registro de `takeOrder` indica retorno `Order` sem parâmetros e prevê `null` fora da posição da tela do caixa ou sem cliente aguardando. O script confirma a chamada C# `robot.TakeOrder()`.
