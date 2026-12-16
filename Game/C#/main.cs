@@ -1,13 +1,19 @@
+using Spot;
+using Navigation;
+
 Spot garage = new Spot(7, 3, "a Garagem", Direction.Right);
 Spot register = new Spot(5, 2, "o Caixa", Direction.Down);
 Spot checkout = new Spot(6, 2, "o Pacote", Direction.Down);
 
-ShelfSpot tomato = new ShelfSpot(0, 3, "a prateleira de Tomates", Direction.Up, Product.Tomato);
-ShelfSpot pumpkin = new ShelfSpot(1, 3, "a prateleira de Abóboras", Direction.Up, Product.Pumpkin);
-ShelfSpot bread = new ShelfSpot(5, 3, "a prateleira de Pães", Direction.Up, Product.Bread);
-ShelfSpot soda = new ShelfSpot(2, 3, "a geladeira de Refri", Direction.Up, Product.Soda);
-ShelfSpot milk = new ShelfSpot(4, 3, "a geladeira de Leite", Direction.Up, Product.Milk);
-ShelfSpot beer = new ShelfSpot(3, 3, "a geladeira de Cerveja", Direction.Up, Product.Beer);
+TShelfSpot tomato = new TShelfSpot(0, 3, "a prateleira de Tomates", Direction.Up, Product.Tomato);
+TShelfSpot pumpkin = new TShelfSpot(1, 3, "a prateleira de Abóboras", Direction.Up, Product.Pumpkin);
+TShelfSpot bread = new TShelfSpot(5, 3, "a prateleira de Pães", Direction.Up, Product.Bread);
+TShelfSpot soda = new TShelfSpot(2, 3, "a geladeira de Refri", Direction.Up, Product.Soda);
+TShelfSpot milk = new TShelfSpot(4, 3, "a geladeira de Leite", Direction.Up, Product.Milk);
+TShelfSpot beer = new TShelfSpot(3, 3, "a geladeira de Cerveja", Direction.Up, Product.Beer);
+TShelfSpot cigar = new TShelfSpot(0, 2, "a prateleira de Cigarro", Direction.Down, Product.Cigarettes);
+TShelfSpot chocolate = new TShelfSpot(2, 1, "a expositor de Chocolates", Direction.Left, Product.Chocolate);
+TShelfSpot fertilizer = new TShelfSpot(7, 2, "a bancada de Fertilizante", Direction.Down, Product.Fertilizer);
 
 void ResetPos() {
     register.GoTo();
@@ -93,92 +99,41 @@ void Main() {
         }
     }
     
-    if (order.GetCount(Product.Milk) != 0) {
-        if (order.GetRemaining(Product.Milk) == 0) {
-            order.Remove(Product.Milk);
+    if (order.GetCount(Product.Cigarettes) != 0) {
+        if (order.GetRemaining(Product.Cigarettes) == 0) {
+            order.Remove(Product.Cigarettes);
+        } else if (!isCigarAllow) {
+            Console.WriteLine("Removendo " + Product.Cigarettes.ToString() + " do pedido pois não é permitido!");
+            order.Remove(Product.Cigarettes);
         } else {
-            milk.PickOrderProduct(order);
+            cigar.PickOrderProduct(order);
             ResetPos();
         }
     }
+    
+    if (order.GetCount(Product.Chocolate) != 0) {
+        if (order.GetRemaining(Product.Chocolate) == 0) {
+            order.Remove(Product.Chocolate);
+        } else {
+            chocolate.PickOrderProduct(order);
+            ResetPos();
+        }
+    }
+    
+    if (order.GetCount(Product.Fertilizer) != 0) {
+        if (order.GetRemaining(Product.Fertilizer) == 0) {
+            order.Remove(Product.Fertilizer);
+        } else {
+            fertilizer.PickOrderProduct(order);
+            ResetPos();
+        }
+    }
+
     ResetPos();
 }
 
-class Spot {
-    private int x;
-    private int y;
-    private Direction facing;
-    public string Name { get; set; }
-
-    public Spot(int x, int y, string name, Direction facing) {
-        this.x = x;
-        this.y = y;
-        Name = name;
-        this.facing = facing;
-    }
-
-    public bool GoTo() {
-        Console.WriteLine("O Robô está indo até " + this.Name + " em X " + this.x + " e Y " + this.y);
-        if (this.MoveX(this.x) == false) {
-            return false;
-        }
+class TShelfSpot {
     
-        if (this.MoveY(this.y) == false) {
-            return false;
-        }
-    
-        robot.Turn(this.facing);
-        return true;
-    }
-
-    public bool AssertPos() {
-        if (robot.GetX() == this.x && robot.GetY() == this.y) {
-            Console.WriteLine("[PASS]");
-            return true;
-        } else {
-            Console.WriteLine("[FAIL]");
-            return false;
-        }
-    }
-    
-    private bool MoveX(int targetX) {
-        while (robot.GetX() != targetX) {
-            int previousX = robot.GetX();
-    
-            if (previousX < targetX) {
-                robot.Move(Direction.Right);
-            } else {
-                robot.Move(Direction.Left);
-            }
-    
-            if (robot.GetX() == previousX) {
-                return false;
-            }
-        }
-    
-        return true;
-    }
-    
-    private bool MoveY(int targetY) {
-        while (robot.GetY() != targetY) {
-            int previousY = robot.GetY();
-    
-            if (previousY > targetY) {
-                robot.Move(Direction.Down);
-            } else {
-                robot.Move(Direction.Up);
-            }
-    
-            if (robot.GetY() == previousY) {
-                return false;
-            }
-        }
-    
-        return true;
-    }
-}
-
-class ShelfSpot {
     private int x;
     private int y;
     private Direction facing;
@@ -187,7 +142,7 @@ class ShelfSpot {
     private Spot checkout;
     private Spot garage;
 
-    public ShelfSpot(int x, int y, string name, Direction facing, Product product) {
+    public TShelfSpot(int x, int y, string name, Direction facing, Product product) {
         this.x = x;
         this.y = y;
         Name = name;
@@ -199,7 +154,7 @@ class ShelfSpot {
     }
 
     public bool PickOrderProduct(Order order) {
-        this.GoTo();
+        Navigation.GoTo(this.x, this.y, this.facing);
         while (robot.GetLoad() != order.GetRemaining(this.product)) {
             if (robot.GetShelf().IsEmpty()) {
                 if (robot.GetLoad() != 0) {
@@ -236,8 +191,7 @@ class ShelfSpot {
         while (store.CallDelivery(list) == false){
             Console.WriteLine("Aguardando o caminhão...");
         }
-
-        store.CallDelivery(list);
+ 
         list.Clear();
     
         // Go to the Garage
@@ -248,71 +202,11 @@ class ShelfSpot {
             robot.Pick(this.product);
         }
     
-        this.GoTo();
+        Navigation.GoTo(this.x, this.y, this.facing);
     
         // Coloca os produtos na prateleira
         while (robot.GetLoad() != 0) {
             robot.PutOnShelf(this.product);
         }
-    }
-
-    public bool GoTo() {
-        Console.WriteLine("O Robô está indo até " + this.Name + " em X " + this.x + " e Y " + this.y);
-        if (this.MoveX(this.x) == false) {
-            return false;
-        }
-    
-        if (this.MoveY(this.y) == false) {
-            return false;
-        }
-    
-        robot.Turn(this.facing);
-        return true;
-    }
-
-    public bool AssertPos() {
-        if (robot.GetX() == this.x && robot.GetY() == this.y) {
-            Console.WriteLine("[PASS]");
-            return true;
-        } else {
-            Console.WriteLine("[FAIL]");
-            return false;
-        }
-    }
-    
-    private bool MoveX(int targetX) {
-        while (robot.GetX() != targetX) {
-            int previousX = robot.GetX();
-    
-            if (previousX < targetX) {
-                robot.Move(Direction.Right);
-            } else {
-                robot.Move(Direction.Left);
-            }
-    
-            if (robot.GetX() == previousX) {
-                return false;
-            }
-        }
-    
-        return true;
-    }
-    
-    private bool MoveY(int targetY) {
-        while (robot.GetY() != targetY) {
-            int previousY = robot.GetY();
-    
-            if (previousY > targetY) {
-                robot.Move(Direction.Down);
-            } else {
-                robot.Move(Direction.Up);
-            }
-    
-            if (robot.GetY() == previousY) {
-                return false;
-            }
-        }
-    
-        return true;
     }
 }
