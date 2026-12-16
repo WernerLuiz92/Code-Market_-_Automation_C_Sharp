@@ -32,6 +32,8 @@ Ao parar no meio de uma tarefa, registre no cartão a próxima ação concreta. 
 
 ## Ambiente de estudo · 16/12/2026
 
+Depois de atualizar o repositório em outro computador, abra a pasta `Vault/` como cofre no Obsidian. Se o modo restrito estiver ativo, revise os plugins e habilite os plugins da comunidade para carregar a configuração. O repositório inclui o tema, os cinco plugins, os atalhos e os três espaços de trabalho salvos. Cada computador mantém suas próprias abas abertas.
+
 Abra [[Início]] para acessar o painel, os seis mapas de [[Mapa da API.canvas|Canvas]] e a [[Validação por linguagem.base|base de pesquisa]]. Para navegar pelas seções de uma nota, abra o **Sumário** na barra direita. Os marcadores ficam à esquerda. Use a Paleta de Comandos para carregar os espaços **Desenvolvimento**, **Pesquisa** e **Gameplay**.
 
 O cofre usa Minimal com a paleta Nord, Minimal Theme Settings, Style Settings, Homepage, Quick Switcher++ e Advanced Tables. As notas de exercício ficam em [[Primeira extensão]], as evidências em [[Fontes do jogo]] e os modelos em [[Caderno de estudos]]. Os atalhos na raiz preservam os links antigos do Jira. A próxima atividade continua sendo a etapa 1 do CODE-3.

@@ -40,3 +40,12 @@
 .cm-home .callout-title { font-size: 1.04em; }
 .cm-home .callout-content p:last-child { margin-bottom: 0; }
 .cm-home .markdown-preview-sizer > div > p { margin-block: .7em; }
+
+body .workspace-leaf-content .cm-home .metadata-container,
+body .workspace-leaf-content .cm-home .metadata-properties,
+body .cm-home .mod-header .metadata-container,
+body .cm-home .frontmatter-container,
+body .cm-home .mod-header:has(.metadata-container),
+body .cm-api.markdown-preview-view .mod-header:has(.metadata-container) {
+  display: none !important;
+}
