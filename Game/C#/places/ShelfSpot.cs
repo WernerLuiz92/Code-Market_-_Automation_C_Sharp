@@ -6,7 +6,7 @@ class ShelfSpot : Spot {
     private Spot checkout;
     private Spot garage;
 
-    public TShelfSpot(
+    public ShelfSpot(
             int x,
             int y,
             string name,
