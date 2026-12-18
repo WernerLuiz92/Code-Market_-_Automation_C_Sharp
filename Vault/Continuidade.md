@@ -2,6 +2,8 @@
 
 ## Ponto de retomada
 
+Gameplay em 17/12/2026 · Ajustado `Game/C#/robot/navigation.cs` para repetir X após alcançar Y em caso de bloqueio horizontal. Falta conferir no jogo um caminho com a linha de destino livre e outro com ela bloqueada. Ver [[Movimentos e mapa]].
+
 Em 16/12/2026, removemos o protótipo e a configuração de depuração. O exercício ainda está por começar. Os scripts de gameplay ficam em `Game/`, incluindo `Game/C#/main.cs`.
 
 **Ao abrir em casa**, leia [[Início]] e esta nota. Abra [[Primeira extensão|Extensão do VS Code]] na etapa 1 do [CODE-3](https://wgottschaltprojects.atlassian.net/browse/CODE-3). Crie `Extension/` na raiz se estiver ausente e abra essa pasta no VS Code. O Git não versiona pastas vazias.

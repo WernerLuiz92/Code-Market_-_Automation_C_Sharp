@@ -3,9 +3,9 @@
 using static Navigation;
 
 class Spot {
-    private int x;
-    private int y;
-    private Direction facing;
+    protected int x;
+    protected int y;
+    protected Direction facing;
     public string Name { get; set; }
 
     public Spot(int x, int y, string name, Direction facing) {

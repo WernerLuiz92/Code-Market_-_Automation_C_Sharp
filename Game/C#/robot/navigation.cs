@@ -5,11 +5,14 @@ static class Navigation {
 
     public static bool GoTo(int x, int y, Direction facing) {
         Console.WriteLine("O Robô está indo até X " + x + " e Y " + y);
-        if (MoveX(x) == false) {
+    
+        bool reachedX = MoveX(x);
+    
+        if (MoveY(y) == false) {
             return false;
         }
     
-        if (MoveY(y) == false) {
+        if (!reachedX && !MoveX(x)) {
             return false;
         }
     

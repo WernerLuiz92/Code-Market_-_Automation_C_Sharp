@@ -4,6 +4,8 @@
 
 ## Um passo de cada vez
 
+Em 17/12/2026, ajustamos `Navigation.GoTo` para tentar X, depois Y e repetir X apenas se a primeira tentativa falhou e Y chegou ao destino. O script detecta bloqueio quando a coordenada permanece igual após um passo. Falta validar no jogo. Versão da sessão não informada.
+
 `GameScripting.ToVector` associa UP, DOWN, LEFT e RIGHT aos vetores de direção da Unity. No script C# aparecem `Direction.Up`, `Direction.Down`, `Direction.Left` e `Direction.Right`. Os exemplos locais da DLL também mostram `Move`, `CanMove`, `Turn`, `GetX`, `GetY` e `IsFacing`.
 
 ```csharp

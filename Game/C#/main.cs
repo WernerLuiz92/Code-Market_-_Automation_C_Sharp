@@ -13,7 +13,7 @@ ShelfSpot soda = new ShelfSpot(2, 3, "a geladeira de Refri", Direction.Up, Produ
 ShelfSpot milk = new ShelfSpot(4, 3, "a geladeira de Leite", Direction.Up, Product.Milk, checkout, garage);
 ShelfSpot beer = new ShelfSpot(3, 3, "a geladeira de Cerveja", Direction.Up, Product.Beer, checkout, garage);
 ShelfSpot cigar = new ShelfSpot(0, 2, "a prateleira de Cigarro", Direction.Down, Product.Cigarettes, checkout, garage);
-ShelfSpot chocolate = new ShelfSpot(2, 1, "o expositor de Chocolate", Direction.Left, Product.Chocolate, checkout, garage);
+ShelfSpot chocolate = new ShelfSpot(1, 2, "o expositor de Chocolate", Direction.Down, Product.Chocolate, checkout, garage);
 ShelfSpot fertilizer = new ShelfSpot(7, 2, "a bancada de Fertilizante", Direction.Down, Product.Fertilizer, checkout, garage);
 
 void ResetPos() {
@@ -85,6 +85,15 @@ void Main() {
             order.Remove(Product.Soda);
         } else {
             soda.PickOrderProduct(order);
+            ResetPos();
+        }
+    }
+
+    if (order.GetCount(Product.Milk) != 0) {
+        if (order.GetRemaining(Product.Milk) == 0) {
+            order.Remove(Product.Milk);
+        } else {
+            milk.PickOrderProduct(order);
             ResetPos();
         }
     }
