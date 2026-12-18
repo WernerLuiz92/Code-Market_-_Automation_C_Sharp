@@ -7,14 +7,14 @@ class ShelfSpot : Spot {
     private Spot garage;
 
     public ShelfSpot(
-int x,
- int y,
- string name,
- Direction facing,
- Product product,
- Spot checkout,
- Spot garage
-) : base(x, y, name, facing) {
+        int x,
+        int y,
+        string name,
+        Direction facing,
+        Product product,
+        Spot checkout,
+        Spot garage
+    ) : base(x, y, name, facing) {
         this.x = x;
         this.y = y;
         Name = name;
